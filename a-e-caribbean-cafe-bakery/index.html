@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>A &amp; E Caribbean Cafe &amp; Bakery | Greenacres &amp; Delray Beach</title>
+<meta name="description" content="A &amp; E Caribbean Cafe &amp; Bakery: Haitian cafe and bakery with two locations, 6073 Lake Worth Rd in Greenacres and 2200 Lake Ida Rd in Delray Beach, FL.">
+<meta name="theme-color" content="#2b1810">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%237a3418'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23e9a23b'/%3E%3Ctext x='32' y='40' font-family='Georgia,serif' font-size='21' font-weight='700' text-anchor='middle' fill='%232b1810'%3EA%26E%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  color-scheme:light;
+  --cocoa:#2b1810;
+  --cocoa-2:#4a2c1d;
+  --cocoa-soft:#6b4a38;
+  --iron:#7a3418;
+  --iron-2:#9a4721;
+  --crust:#f6ead6;
+  --crumb:#fcf6ec;
+  --flour:#fffcf6;
+  --marigold:#e9a23b;
+  --marigold-2:#f4c46a;
+  --hibiscus:#b8283a;
+  --hibiscus-2:#d9475a;
+  --indigo:#1d2b55;
+  --indigo-2:#141e3d;
+  --leaf:#2f6646;
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --gutter:16px;
+  --ease:cubic-bezier(.2,.75,.15,1);
+  --radius:22px;
+}
+@media (min-width:600px){:root{--gutter:28px}}
+@media (min-width:1000px){:root{--gutter:40px}}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:70px}
+body{background:var(--crumb);color:var(--cocoa);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding-left:max(var(--gutter),env(safe-area-inset-left,0px));padding-right:max(var(--gutter),env(safe-area-inset-right,0px))}
+
+/* ---------- Concept banner (required) ---------- */
+.concept{background:var(--cocoa);color:var(--crust);font-size:.82rem;line-height:1.4}
+.concept .wrap{padding-top:.5rem;padding-bottom:.5rem;text-align:center}
+.concept span{margin-right:.4rem}
+.concept a{color:var(--marigold-2);font-weight:700;display:inline-block;padding:.85rem .4rem;margin:-.85rem 0;white-space:nowrap;text-underline-offset:3px}
+
+/* ---------- Header ---------- */
+.nav{position:sticky;top:0;z-index:40;background:rgba(252,246,236,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(43,24,16,.12);transition:box-shadow .3s}
+.nav.scrolled{box-shadow:0 6px 24px -14px rgba(43,24,16,.5)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:.75rem;height:60px}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;min-height:44px;min-width:0}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{font-family:var(--serif);font-weight:800;font-size:1.15rem;line-height:1;white-space:nowrap}
+.brand b em{font-style:italic;font-weight:500;color:var(--hibiscus)}
+.brand small{display:none;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--cocoa-soft);margin-top:.2rem}
+@media (min-width:480px){.brand small{display:block}}
+.nav-links{display:none;list-style:none;gap:.2rem}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 .85rem;font-weight:600;text-decoration:none;border-radius:999px;transition:background .25s}
+.nav-links a:hover{background:rgba(122,52,24,.1)}
+@media (min-width:880px){.nav-links{display:flex}}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.7rem 1.2rem;border-radius:999px;border:2px solid transparent;font-family:var(--sans);font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform .3s var(--ease),background .25s,box-shadow .3s var(--ease),color .25s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}
+.btn-iron{background:var(--iron);color:var(--flour);box-shadow:0 10px 22px -12px rgba(122,52,24,.9)}
+.btn-iron:hover{background:var(--iron-2)}
+.btn-gold{background:var(--marigold);color:var(--cocoa);box-shadow:0 10px 22px -12px rgba(160,96,10,.9)}
+.btn-gold:hover{background:var(--marigold-2)}
+.btn-line{border-color:currentColor;background:transparent}
+.btn-line:hover{background:rgba(43,24,16,.06)}
+.btn-sm{min-height:44px;padding:.45rem 1rem;font-size:.92rem}
+.btn .two{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.btn .two small{font-weight:500;font-size:.82rem;opacity:.85;font-variant-numeric:tabular-nums}
+
+/* ---------- Cut-metal trims ---------- */
+.scallop{height:18px;background:radial-gradient(circle at 50% 0,var(--s,var(--iron)) 9px,transparent 9.6px) 0 0/22px 18px repeat-x}
+.punch{height:12px;background:radial-gradient(circle,var(--p,var(--marigold)) 2.6px,transparent 3px) 0 50%/16px 12px repeat-x}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;isolation:isolate;background:
+  radial-gradient(900px 520px at 85% 10%,rgba(233,162,59,.28),transparent 60%),
+  radial-gradient(700px 500px at -10% 100%,rgba(184,40,58,.10),transparent 60%),
+  var(--crumb)}
+.hero-grid{display:grid;gap:2.2rem;padding-top:clamp(2rem,6vw,4.5rem);padding-bottom:clamp(2.5rem,7vw,5rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--iron)}
+.eyebrow i{width:22px;height:2px;background:currentColor;flex:none;display:none}
+@media (min-width:600px){.eyebrow i{display:block}}
+h1{font-family:var(--serif);font-weight:800;line-height:.95;letter-spacing:-.02em;margin-top:1rem}
+h1 .big{display:block;font-size:clamp(4.2rem,22vw,9.5rem);color:var(--iron);font-variation-settings:"opsz" 144;padding-bottom:.16em}
+h1 .big em{font-style:italic;font-weight:500;color:var(--hibiscus)}
+h1 .sub{display:block;font-size:clamp(1.55rem,6.4vw,2.7rem);font-weight:700;margin-top:.3rem;color:var(--cocoa)}
+h1 .sub em{font-style:italic;font-weight:500;color:var(--cocoa-soft)}
+.lead{margin-top:1.2rem;font-size:clamp(1.05rem,1.7vw,1.2rem);max-width:46ch;color:var(--cocoa-2)}
+.hero-calls{display:grid;gap:.7rem;margin-top:1.6rem}
+@media (min-width:520px){.hero-calls{grid-template-columns:1fr 1fr}}
+.hero-calls .btn{justify-content:flex-start;padding-left:1rem;padding-right:1.2rem;border-radius:18px}
+.hero-more{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin-top:1rem}
+.hero-more a{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;font-weight:700;color:var(--iron);text-underline-offset:4px}
+.hero-more svg{width:18px;height:18px}
+.hero-art{position:relative;width:100%;max-width:460px;margin:0 auto}
+.hero-art svg{width:100%;height:auto;filter:drop-shadow(0 24px 30px rgba(43,24,16,.25))}
+.art-note{position:absolute;left:50%;bottom:-.4rem;transform:translateX(-50%);white-space:nowrap;font-size:.72rem;letter-spacing:.06em;color:var(--cocoa-soft);background:var(--crumb);padding:.15rem .6rem;border-radius:999px;border:1px solid rgba(43,24,16,.12)}
+@media (min-width:940px){
+  .hero-grid{grid-template-columns:1.1fr .9fr;align-items:center;gap:3rem}
+}
+
+/* entrance */
+.rise{opacity:0;transform:translateY(20px);animation:rise .9s var(--ease) forwards}
+.d1{animation-delay:.05s}.d2{animation-delay:.16s}.d3{animation-delay:.28s}.d4{animation-delay:.4s}.d5{animation-delay:.52s}
+@keyframes rise{to{opacity:1;transform:none}}
+.bloom{opacity:0;transform:scale(.92) rotate(-6deg);animation:bloom 1.3s var(--ease) .2s forwards}
+@keyframes bloom{to{opacity:1;transform:none}}
+
+/* medallion motion */
+.rays{transform-origin:200px 132px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring{animation:march 14s linear infinite}
+@keyframes march{to{stroke-dashoffset:-180}}
+.bird{transform-box:fill-box;transform-origin:50% 100%;animation:bob 4.6s ease-in-out infinite}
+.bird.b2{animation-delay:-2.3s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(-3deg)}}
+.leafs{transform-box:fill-box;transform-origin:50% 100%;animation:sway 7s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+.steam path{stroke-dasharray:60;stroke-dashoffset:60;animation:steam 4s ease-in-out infinite}
+.steam path:nth-child(2){animation-delay:1.3s}
+.steam path:nth-child(3){animation-delay:2.6s}
+@keyframes steam{0%{stroke-dashoffset:60;opacity:0}30%{opacity:.9}100%{stroke-dashoffset:-60;opacity:0}}
+
+/* ---------- Strip ---------- */
+.strip{background:var(--iron);color:var(--crust);overflow:hidden}
+.strip-track{display:flex;width:max-content;animation:slide 40s linear infinite}
+.strip span{display:flex;align-items:center;gap:1.6rem;padding:.8rem 1.6rem 0.8rem 0;font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,2.4vw,1.35rem);white-space:nowrap}
+.strip span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--marigold);box-shadow:0 0 0 4px rgba(233,162,59,.25);flex:none}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- Sections ---------- */
+.sec{position:relative;padding:clamp(3.5rem,8vw,6.5rem) 0}
+.kicker{display:inline-flex;align-items:center;gap:.5rem;font-weight:800;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--iron)}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--marigold);box-shadow:0 0 0 3px rgba(233,162,59,.3)}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,6.2vw,3.5rem);line-height:1.02;letter-spacing:-.015em;margin-top:.8rem;max-width:20ch}
+h2 em{font-style:italic;font-weight:500}
+.sec-lead{margin-top:1rem;font-size:1.08rem;max-width:58ch;color:var(--cocoa-2)}
+.tbc{display:inline-flex;align-items:flex-start;gap:.5rem;margin-top:1.1rem;font-size:.88rem;font-weight:600;line-height:1.4;background:var(--flour);border:1.5px dashed var(--cocoa-soft);color:var(--cocoa-2);border-radius:12px;padding:.5rem .8rem;max-width:100%}
+.tbc i{width:9px;height:9px;border-radius:50%;background:var(--marigold);flex:none;margin-top:.3rem}
+
+/* Locations */
+.locs{background:var(--cocoa);color:var(--crust)}
+.locs .kicker{color:var(--marigold-2)}
+.locs .sec-lead{color:rgba(246,234,214,.82)}
+.locs .tbc{background:rgba(246,234,214,.06);border-color:rgba(246,234,214,.4);color:rgba(246,234,214,.9)}
+.loc-grid{display:grid;gap:1.4rem;margin-top:2.4rem}
+@media (min-width:820px){.loc-grid{grid-template-columns:1fr 1fr}}
+.loc{position:relative;display:flex;flex-direction:column;background:var(--crumb);color:var(--cocoa);border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 50px -30px rgba(0,0,0,.6)}
+.loc-top{position:relative;padding:1.4rem 1.4rem 1.2rem;background:var(--c,var(--marigold));color:var(--cocoa);overflow:hidden}
+.loc:nth-child(2) .loc-top{--c:var(--hibiscus);color:var(--flour)}
+.loc-top .num{position:absolute;right:-.3rem;top:-1.6rem;font-family:var(--serif);font-weight:800;font-style:italic;font-size:7.5rem;line-height:1;opacity:.16;pointer-events:none}
+.loc-top .city{font-family:var(--serif);font-weight:700;font-size:clamp(1.8rem,6vw,2.4rem);line-height:1}
+.loc-top .area{font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;opacity:.85;margin-bottom:.4rem}
+.loc .scallop{--s:var(--c,var(--marigold));margin-top:-1px}
+.loc:nth-child(2) .scallop{--s:var(--hibiscus)}
+.loc-body{display:flex;flex-direction:column;gap:1.1rem;padding:.6rem 1.4rem 1.5rem;flex:1}
+.row{display:grid;grid-template-columns:24px 1fr;gap:.75rem;align-items:start}
+.row svg{width:22px;height:22px;color:var(--iron);margin-top:2px}
+.row b{display:block;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cocoa-soft)}
+.row p,.row address{font-style:normal;font-size:1.05rem;font-weight:600;line-height:1.4}
+.row .muted{font-weight:500;color:var(--cocoa-soft);font-size:.95rem}
+.loc-actions{display:grid;gap:.6rem;margin-top:auto;padding-top:.4rem}
+@media (min-width:380px){.loc-actions{grid-template-columns:1fr 1fr}}
+.loc-actions .btn{padding-left:.9rem;padding-right:.9rem}
+.loc-extra{font-size:.92rem;color:var(--cocoa-soft)}
+.loc-extra a{font-weight:700;color:var(--iron);display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
+
+/* Menu */
+.menu{background:var(--crust)}
+.menu .head{display:grid;gap:1rem}
+@media (min-width:900px){.menu .head{grid-template-columns:1.2fr .8fr;align-items:end}}
+.dishes{display:grid;gap:1rem;margin-top:2.2rem;grid-template-columns:1fr}
+@media (min-width:560px){.dishes{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.dishes{grid-template-columns:repeat(4,1fr)}}
+.dish{position:relative;background:var(--flour);border-radius:var(--radius);padding:1.3rem 1.3rem 1.4rem;border:1px solid rgba(43,24,16,.1);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.dish:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(43,24,16,.55)}
+.plate{width:84px;height:84px;border-radius:50%;background:var(--crumb);box-shadow:inset 0 0 0 6px var(--flour),inset 0 0 0 7px rgba(43,24,16,.12),0 8px 18px -10px rgba(43,24,16,.5);position:relative;margin-bottom:1rem}
+.plate::before{content:"";position:absolute;inset:16px;border-radius:50%;background:var(--food)}
+.plate::after{content:"";position:absolute;width:20px;height:20px;border-radius:50%;right:12px;top:10px;background:var(--dot,var(--leaf));box-shadow:-34px 34px 0 -4px var(--dot2,var(--marigold))}
+.dish h3{font-family:var(--serif);font-weight:700;font-size:1.45rem;line-height:1.1}
+.dish h3 small{display:block;font-family:var(--sans);font-size:.85rem;font-weight:600;color:var(--cocoa-soft);margin-top:.25rem;letter-spacing:.02em}
+.dish p{margin-top:.6rem;font-size:.96rem;color:var(--cocoa-2)}
+.sides{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem;list-style:none}
+.sides li{font-size:.8rem;font-weight:600;background:var(--crust);border-radius:999px;padding:.2rem .6rem}
+.src{margin-top:1.2rem;font-size:.88rem;color:var(--cocoa-soft);max-width:70ch}
+
+.samples{display:grid;gap:1.2rem;margin-top:2.6rem}
+@media (min-width:820px){.samples{grid-template-columns:1fr 1fr}}
+.sample{position:relative;border:2px dashed rgba(43,24,16,.3);border-radius:var(--radius);padding:1.3rem 1.3rem 1rem;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(255,252,246,.55) 14px 28px)}
+.sample-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.3rem 1rem}
+.sample-h h3{font-family:var(--serif);font-weight:700;font-size:1.4rem}
+.flag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--cocoa);color:var(--crust);border-radius:6px;padding:.2rem .5rem}
+.sample ul{list-style:none;margin-top:.6rem}
+.sample li{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;padding:.75rem 0;border-bottom:1px dotted rgba(43,24,16,.3)}
+.sample li:last-child{border-bottom:0}
+.sample li b{font-style:italic;font-weight:600;color:var(--cocoa-soft)}
+.sample li span{color:var(--cocoa-soft);opacity:.75;font-variant-numeric:tabular-nums}
+.sample li small{grid-column:1/-1;color:var(--cocoa-soft);opacity:.8;font-size:.88rem}
+
+/* Cakes & catering */
+.cakes{background:var(--hibiscus);color:var(--flour);overflow:hidden}
+.cakes .kicker{color:var(--marigold-2)}
+.cakes .kicker::before{background:var(--marigold-2)}
+.cakes .sec-lead{color:rgba(255,252,246,.9)}
+.cakes .tbc{background:rgba(255,252,246,.1);border-color:rgba(255,252,246,.55);color:var(--flour)}
+.cake-grid{display:grid;gap:2rem;align-items:center}
+@media (min-width:900px){.cake-grid{grid-template-columns:1.15fr .85fr;gap:3rem}}
+.occasions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem;list-style:none}
+.occasions li{border:1.5px solid rgba(255,252,246,.5);border-radius:999px;padding:.35rem .85rem;font-weight:600;font-size:.92rem}
+.cake-actions{display:grid;gap:.7rem;margin-top:1.8rem}
+@media (min-width:520px){.cake-actions{grid-template-columns:1fr 1fr}}
+.cake-actions .btn{justify-content:flex-start;border-radius:18px}
+.btn-flour{background:var(--flour);color:var(--hibiscus)}
+.btn-flour:hover{background:#fff}
+.cake-art{max-width:min(380px,82%);width:100%;margin:0 auto}
+.cake-art svg{width:100%;height:auto}
+.sprinkle{animation:twinkle 3s ease-in-out infinite}
+.sprinkle:nth-child(2n){animation-delay:-1.5s}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* Claim */
+.claim{background:var(--indigo);color:var(--crust);text-align:center;overflow:hidden}
+.claim .punch{position:absolute;left:0;right:0;top:18px;--p:rgba(233,162,59,.55)}
+.claim .kicker{color:var(--marigold-2)}
+.claim h2{margin-left:auto;margin-right:auto;max-width:22ch;color:var(--flour)}
+.claim p{max-width:56ch;margin:1.2rem auto 0;color:rgba(246,234,214,.85);font-size:1.06rem}
+.contact{display:inline-block;margin-top:1.8rem;font-family:var(--serif);font-weight:700;font-size:clamp(1.05rem,3.4vw,1.45rem);background:var(--marigold);color:var(--cocoa);border-radius:18px;padding:.95rem 1.4rem;max-width:100%;overflow-wrap:anywhere;box-shadow:0 18px 36px -18px rgba(0,0,0,.7)}
+.claim ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:2rem}
+.claim li{border:1.5px solid rgba(246,234,214,.3);border-radius:999px;padding:.35rem .9rem;font-size:.9rem}
+
+/* Footer */
+footer{background:var(--cocoa);color:var(--crust);padding:2.8rem 0 2rem;font-size:.94rem}
+.foot{display:grid;gap:1.8rem}
+@media (min-width:820px){.foot{grid-template-columns:1.2fr 1fr 1fr}}
+.foot .brand b{white-space:normal}
+.foot .brand b em{color:var(--marigold-2)}
+.foot h4{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--marigold-2);margin-bottom:.5rem}
+.foot address{font-style:normal;opacity:.9}
+.foot a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:3px}
+.fine{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(246,234,214,.15);font-size:.8rem;opacity:.72;max-width:90ch}
+
+/* Reveal */
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.r2{transition-delay:.12s}
+.js .reveal.r3{transition-delay:.24s}
+.js .reveal.r4{transition-delay:.36s}
+
+@media (hover:none){.btn:hover,.dish:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .rise,.bloom,.js .reveal{opacity:1 !important;transform:none !important}
+  .steam path{stroke-dashoffset:0;opacity:.7}
+}
+</style>
+</head>
+<body>
+
+<!-- Concept banner (required) -->
+<div class="concept" role="note">
+  <div class="wrap">
+    <span>Website concept prepared for A &amp; E Caribbean Cafe &amp; Bakery. Not the business's official website.</span>
+    <a href="#claim">Get this site</a>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="A &amp; E Caribbean Cafe &amp; Bakery, back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="#7a3418"/>
+        <g fill="#e9a23b"><path d="M32 6l3 9h-6z"/><path d="M32 58l3-9h-6z"/><path d="M6 32l9-3v6z"/><path d="M58 32l-9-3v6z"/><path d="M13.6 13.6l8.5 4.2-4.2 4.2z"/><path d="M50.4 50.4l-8.5-4.2 4.2-4.2z"/><path d="M50.4 13.6l-4.2 8.5-4.2-4.2z"/><path d="M13.6 50.4l4.2-8.5 4.2 4.2z"/></g>
+        <circle cx="32" cy="32" r="13" fill="#e9a23b"/>
+        <path d="M26 33c2 4 10 4 12 0" fill="none" stroke="#7a3418" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="27.5" cy="28.5" r="1.8" fill="#7a3418"/><circle cx="36.5" cy="28.5" r="1.8" fill="#7a3418"/>
+      </svg>
+      <span><b>A <em>&amp;</em> E</b><small>Caribbean Cafe &amp; Bakery</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#locations">Locations</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#cakes">Cakes &amp; catering</a></li>
+    </ul>
+    <a class="btn btn-iron btn-sm" href="#locations">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Find us
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow rise d1"><i></i>Haitian cafe &amp; bakery &middot; Greenacres &amp; Delray Beach</span>
+      <h1 id="h1" class="rise d2">
+        <span class="big">A <em>&amp;</em> E</span>
+        <span class="sub">Caribbean Cafe <em>&amp;</em> Bakery</span>
+      </h1>
+      <p class="lead rise d3">Haitian plates from the kitchen and fresh bakes from the oven, at two locations in Palm Beach County. Pick the one closest to you, call ahead, and get directions in one tap.</p>
+
+      <div class="hero-calls rise d4">
+        <a class="btn btn-iron" href="tel:+15612233377">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          <span class="two">Call Greenacres<small>(561) 223-3377</small></span>
+        </a>
+        <a class="btn btn-gold" href="tel:+15613304140">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          <span class="two">Call Delray Beach<small>(561) 330-4140</small></span>
+        </a>
+      </div>
+      <div class="hero-more rise d5">
+        <a href="#locations">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          Directions to both
+        </a>
+        <a href="#menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V21h16"/></svg>
+          See the menu
+        </a>
+      </div>
+    </div>
+
+    <figure class="hero-art bloom" aria-hidden="true">
+      <!-- Medallion in the style of Haitian cut-metal (fer decoupe) art: sun, tree of life, birds, a steaming pot. Illustration only. -->
+      <svg viewBox="0 0 400 400">
+        <defs>
+          <radialGradient id="gold" cx="50%" cy="38%" r="65%">
+            <stop offset="0" stop-color="#f8d184"/>
+            <stop offset=".6" stop-color="#eaa43e"/>
+            <stop offset="1" stop-color="#d0802a"/>
+          </radialGradient>
+          <radialGradient id="rust" cx="40%" cy="30%" r="80%">
+            <stop offset="0" stop-color="#9a4721"/>
+            <stop offset="1" stop-color="#5e2610"/>
+          </radialGradient>
+          <clipPath id="disc"><circle cx="200" cy="200" r="164"/></clipPath>
+        </defs>
+
+        <circle cx="200" cy="200" r="194" fill="url(#rust)"/>
+        <circle class="ring" cx="200" cy="200" r="180" fill="none" stroke="#f6ead6" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 15" opacity=".85"/>
+        <circle cx="200" cy="200" r="166" fill="#2b1810" opacity=".35"/>
+        <circle cx="200" cy="200" r="164" fill="url(#gold)"/>
+
+        <g clip-path="url(#disc)">
+          <!-- sun rays -->
+          <g class="rays" fill="#b8283a" opacity=".9">
+            <path d="M200 52 C206 70 206 82 200 92 C194 82 194 70 200 52z"/>
+            <path d="M200 212 C206 194 206 182 200 172 C194 182 194 194 200 212z"/>
+            <path d="M120 132 C138 126 150 126 160 132 C150 138 138 138 120 132z"/>
+            <path d="M280 132 C262 126 250 126 240 132 C250 138 262 138 280 132z"/>
+            <path d="M143.4 75.4 C160 84 168 92 171.7 103.7 C160 100 152 92 143.4 75.4z"/>
+            <path d="M256.6 188.6 C240 180 232 172 228.3 160.3 C240 164 248 172 256.6 188.6z"/>
+            <path d="M256.6 75.4 C248 92 240 100 228.3 103.7 C232 92 240 84 256.6 75.4z"/>
+            <path d="M143.4 188.6 C152 172 160 164 171.7 160.3 C168 172 160 180 143.4 188.6z"/>
+          </g>
+          <!-- sun -->
+          <circle cx="200" cy="132" r="30" fill="#7a3418"/>
+          <circle cx="200" cy="132" r="22" fill="none" stroke="#f4c46a" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+          <path d="M190 137c4 6 16 6 20 0" fill="none" stroke="#f4c46a" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="192" cy="127" r="2.6" fill="#f4c46a"/><circle cx="208" cy="127" r="2.6" fill="#f4c46a"/>
+
+          <!-- tree of life -->
+          <g class="leafs">
+            <g fill="none" stroke="#7a3418" stroke-width="9" stroke-linecap="round">
+              <path d="M200 318 C198 290 202 260 200 222"/>
+              <path d="M200 262 C176 256 150 244 140 220 C134 204 148 194 158 204 C164 212 156 220 150 214"/>
+              <path d="M200 262 C224 256 250 244 260 220 C266 204 252 194 242 204 C236 212 244 220 250 214"/>
+              <path d="M200 292 C168 290 128 282 100 258"/>
+              <path d="M200 292 C232 290 272 282 300 258"/>
+            </g>
+            <!-- leaves -->
+            <g fill="#2f6646">
+              <path d="M0 0 C8 -11 24 -11 32 0 C24 11 8 11 0 0z" transform="translate(98 258) rotate(-150)"/>
+              <path d="M0 0 C8 -11 24 -11 32 0 C24 11 8 11 0 0z" transform="translate(116 270) rotate(-120)"/>
+              <path d="M0 0 C8 -11 24 -11 32 0 C24 11 8 11 0 0z" transform="translate(302 258) rotate(-30)"/>
+              <path d="M0 0 C8 -11 24 -11 32 0 C24 11 8 11 0 0z" transform="translate(284 270) rotate(-60)"/>
+              <path d="M0 0 C8 -11 24 -11 32 0 C24 11 8 11 0 0z" transform="translate(200 224) rotate(-90)"/>
+              <path d="M0 0 C8 -11 24 -11 32 0 C24 11 8 11 0 0z" transform="translate(200 230) rotate(-125)"/>
+              <path d="M0 0 C8 -11 24 -11 32 0 C24 11 8 11 0 0z" transform="translate(200 230) rotate(-55)"/>
+              <path d="M0 0 C8 -11 24 -11 32 0 C24 11 8 11 0 0z" transform="translate(168 250) rotate(-100)"/>
+              <path d="M0 0 C8 -11 24 -11 32 0 C24 11 8 11 0 0z" transform="translate(232 250) rotate(-80)"/>
+            </g>
+            <!-- hibiscus blooms -->
+            <g fill="#b8283a">
+              <g transform="translate(150 214)"><circle r="7" cx="0" cy="-7"/><circle r="7" cx="6.7" cy="-2.2"/><circle r="7" cx="4.1" cy="5.7"/><circle r="7" cx="-4.1" cy="5.7"/><circle r="7" cx="-6.7" cy="-2.2"/><circle r="3" fill="#f4c46a"/></g>
+              <g transform="translate(250 214)"><circle r="7" cx="0" cy="-7"/><circle r="7" cx="6.7" cy="-2.2"/><circle r="7" cx="4.1" cy="5.7"/><circle r="7" cx="-4.1" cy="5.7"/><circle r="7" cx="-6.7" cy="-2.2"/><circle r="3" fill="#f4c46a"/></g>
+            </g>
+          </g>
+
+          <!-- birds on the lower branches -->
+          <g class="bird" fill="#7a3418">
+            <path d="M116 266 C122 250 140 246 152 254 L162 248 L158 260 C154 270 138 276 124 272 L106 280 Z"/>
+            <circle cx="148" cy="256" r="1.8" fill="#f4c46a"/>
+          </g>
+          <g class="bird b2" fill="#7a3418">
+            <path d="M284 266 C278 250 260 246 248 254 L238 248 L242 260 C246 270 262 276 276 272 L294 280 Z"/>
+            <circle cx="252" cy="256" r="1.8" fill="#f4c46a"/>
+          </g>
+
+          <!-- ground and pot -->
+          <path d="M20 330 C90 312 310 312 380 330 V400 H20z" fill="#7a3418"/>
+          <g fill="#f4c46a" opacity=".55"><circle cx="70" cy="346" r="2.4"/><circle cx="100" cy="356" r="2.4"/><circle cx="300" cy="346" r="2.4"/><circle cx="330" cy="356" r="2.4"/><circle cx="85" cy="368" r="2.4"/><circle cx="315" cy="368" r="2.4"/></g>
+          <path d="M150 318 H250 C248 346 230 360 200 360 C170 360 152 346 150 318z" fill="#2b1810"/>
+          <rect x="142" y="312" width="116" height="10" rx="5" fill="#2b1810"/>
+          <path d="M142 322 C132 322 130 332 140 334" fill="none" stroke="#2b1810" stroke-width="5" stroke-linecap="round"/>
+          <path d="M258 322 C268 322 270 332 260 334" fill="none" stroke="#2b1810" stroke-width="5" stroke-linecap="round"/>
+          <g fill="#e9a23b"><circle cx="180" cy="336" r="2.6"/><circle cx="200" cy="340" r="2.6"/><circle cx="220" cy="336" r="2.6"/></g>
+          <g class="steam" fill="none" stroke="#fcf6ec" stroke-width="4" stroke-linecap="round">
+            <path d="M172 306 C164 296 180 290 172 280"/>
+            <path d="M228 306 C220 296 236 290 228 280"/>
+            <path d="M120 306 C112 296 128 290 120 282"/>
+          </g>
+        </g>
+      </svg>
+      <figcaption class="art-note">Illustration inspired by Haitian cut-metal art</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-track">
+    <span>Griot</span><span>Dinde frit</span><span>Poule frit</span><span>Legume</span><span>Greenacres</span><span>Delray Beach</span><span>Cafe &amp; bakery</span>
+    <span>Griot</span><span>Dinde frit</span><span>Poule frit</span><span>Legume</span><span>Greenacres</span><span>Delray Beach</span><span>Cafe &amp; bakery</span>
+  </div>
+</div>
+
+<!-- ================= LOCATIONS ================= -->
+<section class="sec locs" id="locations" aria-labelledby="loc-title">
+  <div class="wrap">
+    <span class="kicker reveal">Two locations</span>
+    <h2 id="loc-title" class="reveal">Pick the one <em>closest to you.</em></h2>
+    <p class="sec-lead reveal">One on Lake Worth Road in Greenacres, one on Lake Ida Road in Delray Beach. Each has its own phone line, so call the location you're heading to.</p>
+
+    <div class="loc-grid">
+      <!-- Greenacres -->
+      <article class="loc reveal" aria-labelledby="g-title">
+        <div class="loc-top">
+          <span class="num" aria-hidden="true">01</span>
+          <div class="area">Location one</div>
+          <h3 class="city" id="g-title">Greenacres</h3>
+        </div>
+        <div class="scallop" aria-hidden="true"></div>
+        <div class="loc-body">
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><b>Address</b><address>6073 Lake Worth Rd<br>Greenacres, FL 33463</address></div>
+          </div>
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <div><b>Phone</b><p>(561) 223-3377</p></div>
+          </div>
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <div><b>Hours</b><p>Hours to be confirmed</p><p class="muted">Call ahead before you visit.</p></div>
+          </div>
+          <div class="loc-actions">
+            <a class="btn btn-iron" href="tel:+15612233377">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              Call
+            </a>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=A%20%26%20E%20Caribbean%20Cafe%2C%206073%20Lake%20Worth%20Rd%2C%20Greenacres%2C%20FL%2033463" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+              Directions
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Delray Beach -->
+      <article class="loc reveal r2" aria-labelledby="d-title">
+        <div class="loc-top">
+          <span class="num" aria-hidden="true">02</span>
+          <div class="area">Location two</div>
+          <h3 class="city" id="d-title">Delray Beach</h3>
+        </div>
+        <div class="scallop" aria-hidden="true"></div>
+        <div class="loc-body">
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><b>Address</b><address>2200 Lake Ida Rd, Ste 2F<br>Delray Beach, FL 33445</address></div>
+          </div>
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <div><b>Phone</b><p>(561) 330-4140</p></div>
+          </div>
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <div><b>Hours</b><p>Hours to be confirmed</p><p class="muted">Call ahead before you visit.</p></div>
+          </div>
+          <div class="loc-actions">
+            <a class="btn btn-iron" href="tel:+15613304140">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              Call
+            </a>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=A%20%26%20E%20Caribbean%20Cafe%20%26%20Bakery%2C%202200%20Lake%20Ida%20Rd%2C%20Delray%20Beach%2C%20FL%2033445" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+              Directions
+            </a>
+          </div>
+          <p class="loc-extra">Delivery from this location: <a href="https://www.doordash.com/store/a&amp;e-caribbean-cafe-delray-beach-919223/" target="_blank" rel="noopener">order on DoorDash</a></p>
+        </div>
+      </article>
+    </div>
+
+    <p class="tbc reveal"><i aria-hidden="true"></i>Phone numbers are from public directory listings. Hours differ between listings, so they'll be confirmed with the owner before this site goes live.</p>
+  </div>
+</section>
+
+<!-- ================= MENU ================= -->
+<section class="sec menu" id="menu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="kicker reveal">Menu highlights</span>
+        <h2 id="menu-title" class="reveal">Haitian plates, <em>hot from the kitchen.</em></h2>
+      </div>
+      <p class="sec-lead reveal">A few of the plates on the Delray Beach delivery menu. The full menu for both locations, with prices, would go here once the owner confirms it.</p>
+    </div>
+
+    <div class="dishes">
+      <article class="dish reveal">
+        <div class="plate" style="--food:radial-gradient(circle at 35% 40%,#8a3d1a 0 22%,#a4522a 23% 40%,#2b1810 41% 100%);--dot:#e9a23b;--dot2:#2f6646" aria-hidden="true"></div>
+        <h3>Griot<small>Pork</small></h3>
+        <p>Served with your choice of sides.</p>
+        <ul class="sides" aria-label="Side options">
+          <li>Black rice &amp; plantain</li><li>Ble &amp; plantain</li><li>White rice, bean sauce &amp; plantain</li><li>Plantains only</li>
+        </ul>
+      </article>
+      <article class="dish reveal r2">
+        <div class="plate" style="--food:conic-gradient(from 40deg,#b5662c 0 30%,#f4ead0 0 62%,#d9a441 0 100%);--dot:#2f6646;--dot2:#b8283a" aria-hidden="true"></div>
+        <h3>Dinde frit<small>Fried turkey</small></h3>
+        <p>One of the most-ordered plates on the Delray Beach delivery menu.</p>
+      </article>
+      <article class="dish reveal r3">
+        <div class="plate" style="--food:conic-gradient(from 200deg,#c27a35 0 38%,#f4ead0 0 70%,#e9a23b 0 100%);--dot:#b8283a;--dot2:#2f6646" aria-hidden="true"></div>
+        <h3>Poule frit<small>Fried chicken</small></h3>
+        <p>Another most-ordered plate from the Delray Beach kitchen.</p>
+      </article>
+      <article class="dish reveal r4">
+        <div class="plate" style="--food:radial-gradient(circle at 60% 60%,#5e7a32 0 25%,#7a3418 26% 45%,#4b6a2c 46% 100%);--dot:#e9a23b;--dot2:#f4ead0" aria-hidden="true"></div>
+        <h3>Legume<small>Haitian vegetable stew</small></h3>
+        <p>Listed on the Delray Beach delivery menu.</p>
+      </article>
+    </div>
+    <p class="src reveal">Dishes as listed on the Delray Beach location's public delivery menu. Plate drawings are illustrations, not photos of the food.</p>
+
+    <div class="samples">
+      <div class="sample reveal">
+        <div class="sample-h"><h3>From the bakery case</h3><span class="flag">Sample layout</span></div>
+        <ul>
+          <li><b>Bakery item name</b><span>$00</span><small>Short description, to be confirmed with the owner</small></li>
+          <li><b>Bakery item name</b><span>$00</span><small>Short description, to be confirmed with the owner</small></li>
+          <li><b>Bakery item name</b><span>$00</span><small>Short description, to be confirmed with the owner</small></li>
+        </ul>
+      </div>
+      <div class="sample reveal r2">
+        <div class="sample-h"><h3>Haitian breakfast</h3><span class="flag">Sample layout</span></div>
+        <ul>
+          <li><b>Breakfast dish name</b><span>$00</span><small>Short description, to be confirmed with the owner</small></li>
+          <li><b>Breakfast dish name</b><span>$00</span><small>Short description, to be confirmed with the owner</small></li>
+          <li><b>Coffee or drink</b><span>$00</span><small>Short description, to be confirmed with the owner</small></li>
+        </ul>
+      </div>
+    </div>
+    <p class="tbc reveal"><i aria-hidden="true"></i>Sample menu: bakery and breakfast items and all prices are placeholders, to be confirmed with the owner.</p>
+  </div>
+</section>
+
+<!-- ================= CAKES & CATERING ================= -->
+<section class="sec cakes" id="cakes" aria-labelledby="cake-title">
+  <div class="wrap cake-grid">
+    <div>
+      <span class="kicker reveal">Cakes &amp; catering</span>
+      <h2 id="cake-title" class="reveal">Planning a <em>celebration?</em></h2>
+      <p class="sec-lead reveal">Call the location nearest you to ask about cake orders and food for your party, church event or office lunch.</p>
+      <ul class="occasions reveal" aria-label="Occasions">
+        <li>Birthdays</li><li>Church events</li><li>Office lunches</li><li>Family gatherings</li>
+      </ul>
+      <div class="cake-actions reveal">
+        <a class="btn btn-flour" href="tel:+15612233377">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          <span class="two">Ask in Greenacres<small>(561) 223-3377</small></span>
+        </a>
+        <a class="btn btn-gold" href="tel:+15613304140">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          <span class="two">Ask in Delray Beach<small>(561) 330-4140</small></span>
+        </a>
+      </div>
+      <p class="tbc reveal"><i aria-hidden="true"></i>Sample section: whether each location takes cake orders and catering is to be confirmed with the owner.</p>
+    </div>
+
+    <div class="cake-art reveal r2" aria-hidden="true">
+      <!-- Abstract layered cake illustration, not a photo of their work -->
+      <svg viewBox="0 0 360 360">
+        <circle cx="180" cy="180" r="170" fill="#9e1f30"/>
+        <circle cx="180" cy="180" r="150" fill="none" stroke="#fcf6ec" stroke-width="4" stroke-dasharray="0 14" stroke-linecap="round" opacity=".5"/>
+        <ellipse cx="180" cy="292" rx="122" ry="18" fill="#2b1810" opacity=".35"/>
+        <ellipse cx="180" cy="282" rx="128" ry="20" fill="#fcf6ec"/>
+        <!-- bottom tier -->
+        <path d="M74 206 H286 V270 C286 282 238 290 180 290 C122 290 74 282 74 270z" fill="#f6ead6"/>
+        <ellipse cx="180" cy="206" rx="106" ry="16" fill="#fffcf6"/>
+        <path d="M74 236 C92 248 108 248 126 236 C144 248 160 248 180 236 C200 248 216 248 234 236 C252 248 268 248 286 236" fill="none" stroke="#e9a23b" stroke-width="6" stroke-linecap="round"/>
+        <!-- top tier -->
+        <path d="M112 146 H248 V198 C248 208 218 214 180 214 C142 214 112 208 112 198z" fill="#e9a23b"/>
+        <ellipse cx="180" cy="146" rx="68" ry="11" fill="#f4c46a"/>
+        <path d="M112 146 C112 160 122 168 126 160 C130 172 140 172 144 160 C148 172 158 172 162 160 C166 172 176 172 180 160 C184 172 194 172 198 160 C202 172 212 172 216 160 C220 172 230 172 234 160 C238 168 248 160 248 146" fill="#fffcf6"/>
+        <!-- hibiscus topper -->
+        <g transform="translate(180 128)" fill="#fcf6ec">
+          <circle r="10" cx="0" cy="-10"/><circle r="10" cx="9.5" cy="-3.1"/><circle r="10" cx="5.9" cy="8.1"/><circle r="10" cx="-5.9" cy="8.1"/><circle r="10" cx="-9.5" cy="-3.1"/>
+          <circle r="4.5" fill="#e9a23b"/>
+        </g>
+        <!-- sprinkles -->
+        <g fill="#f4c46a">
+          <circle class="sprinkle" cx="70" cy="110" r="5"/><circle class="sprinkle" cx="292" cy="98" r="4"/><circle class="sprinkle" cx="300" cy="170" r="3.5"/><circle class="sprinkle" cx="58" cy="176" r="3.5"/><circle class="sprinkle" cx="110" cy="80" r="3"/><circle class="sprinkle" cx="252" cy="74" r="3"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CLAIM ================= -->
+<section class="sec claim" id="claim" aria-labelledby="claim-title">
+  <div class="punch" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="kicker reveal">For A &amp; E Caribbean Cafe &amp; Bakery</span>
+    <h2 id="claim-title" class="reveal">Like this design? It can be live on your own domain this week.</h2>
+    <p class="reveal">This concept was built from public listings for both locations. We'd add your confirmed hours, your full menu and prices, and photos of your own food, then put it on your own web address so customers can find both locations in one place.</p>
+    <div class="contact reveal"><span data-agency-contact>Questions? Just reply to the person who shared this link with you.</span></div>
+    <ul class="reveal">
+      <li>Both locations on one site</li><li>Tap-to-call &amp; directions</li><li>Menu you can update</li><li>Cake &amp; catering requests</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="Back to top">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#e9a23b"/><circle cx="32" cy="32" r="13" fill="#7a3418"/><path d="M26 33c2 4 10 4 12 0" fill="none" stroke="#e9a23b" stroke-width="2.6" stroke-linecap="round"/></svg>
+          <b>A <em>&amp;</em> E Caribbean Cafe &amp; Bakery</b>
+        </a>
+        <p style="margin-top:.6rem;opacity:.8">Haitian cafe &amp; bakery in Greenacres and Delray Beach.</p>
+      </div>
+      <div>
+        <h4>Greenacres</h4>
+        <address>6073 Lake Worth Rd<br>Greenacres, FL 33463</address>
+        <a href="tel:+15612233377">(561) 223-3377</a>
+      </div>
+      <div>
+        <h4>Delray Beach</h4>
+        <address>2200 Lake Ida Rd, Ste 2F<br>Delray Beach, FL 33445</address>
+        <a href="tel:+15613304140">(561) 330-4140</a>
+      </div>
+    </div>
+    <p class="fine">Website concept prepared for A &amp; E Caribbean Cafe &amp; Bakery. Not the business's official website. Addresses and phone numbers are from public directory listings; dishes are from the Delray Beach location's public delivery menu. Hours, prices, bakery and breakfast items, and cake and catering details are placeholders to be confirmed with the owner. All artwork is illustration.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  document.documentElement.classList.add('js');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const els = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+    els.forEach(el => io.observe(el));
+  }
+})();
+</script>
+</body>
+</html>
