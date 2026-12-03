@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Sande's Restaurant | Breakfast &amp; Lunch Diner, Delray Beach</title>
+<meta name="description" content="Sande's Restaurant: an old-fashioned breakfast and lunch diner at 1717 N Federal Hwy, Delray Beach, FL. Open daily 6 AM to 2:45 PM. Cash only.">
+<meta name="theme-color" content="#2e1d14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232e1d14'/%3E%3Ccircle cx='32' cy='32' r='23' fill='%23fbf4e6'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23f3b23a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Libre+Franklin:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  color-scheme:light;
+  --roast:#2e1d14;
+  --roast-2:#4a3023;
+  --roast-soft:#74594a;
+  --paper:#fbf4e6;
+  --butter:#f5e6c6;
+  --butter-2:#efd9a8;
+  --plate:#fffdf8;
+  --yolk:#f3b23a;
+  --yolk-2:#f7c766;
+  --ketchup:#b23a28;
+  --ketchup-2:#c94b37;
+  --jade:#a9d3bf;
+  --jade-2:#cfe7da;
+  --jade-deep:#2d6553;
+  --check:#eef2e3;
+  --check-line:#9cbf9f;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"Libre Franklin", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --gutter:16px;
+  --ease:cubic-bezier(.2,.75,.15,1);
+  --radius:20px;
+}
+@media (min-width:600px){:root{--gutter:28px}}
+@media (min-width:1000px){:root{--gutter:40px}}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:68px}
+body{background:var(--paper);color:var(--roast);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yolk);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding-left:max(var(--gutter),env(safe-area-inset-left,0px));padding-right:max(var(--gutter),env(safe-area-inset-right,0px))}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Concept banner (required) ---------- */
+.concept{background:var(--roast);color:var(--butter);font-size:.82rem;line-height:1.4}
+.concept .wrap{padding-top:.5rem;padding-bottom:.5rem;text-align:center}
+.concept span{margin-right:.4rem}
+.concept a{color:var(--yolk-2);font-weight:700;display:inline-block;padding:.85rem .4rem;margin:-.85rem 0;white-space:nowrap;text-underline-offset:3px}
+
+/* ---------- Header ---------- */
+.nav{position:sticky;top:0;z-index:40;background:rgba(251,244,230,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(46,29,20,.12);transition:box-shadow .3s}
+.nav.scrolled{box-shadow:0 8px 24px -16px rgba(46,29,20,.55)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:.6rem;height:60px}
+.brand{display:flex;align-items:center;gap:.55rem;text-decoration:none;min-height:44px;min-width:0}
+.brand svg{width:36px;height:36px;flex:none}
+.brand b{font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1;white-space:nowrap;letter-spacing:.005em}
+.brand small{display:none;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--roast-soft);margin-top:.25rem}
+@media (min-width:480px){.brand small{display:block}}
+.nav-links{display:none;list-style:none;gap:.15rem}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 .85rem;font-weight:600;text-decoration:none;border-radius:999px;transition:background .25s}
+.nav-links a:hover{background:rgba(46,29,20,.07)}
+@media (min-width:860px){.nav-links{display:flex}}
+.nav-call{flex:none}
+.nav-call .long{display:none}
+@media (min-width:420px){.nav-call .long{display:inline}.nav-call .short{display:none}}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.7rem 1.2rem;border-radius:14px;border:2px solid transparent;font-family:var(--sans);font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform .3s var(--ease),background .25s,box-shadow .3s var(--ease),color .25s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}
+.btn-red{background:var(--ketchup);color:var(--plate);box-shadow:0 10px 22px -12px rgba(178,58,40,.95)}
+.btn-red:hover{background:var(--ketchup-2)}
+.btn-roast{background:var(--roast);color:var(--paper);box-shadow:0 10px 22px -12px rgba(46,29,20,.9)}
+.btn-roast:hover{background:var(--roast-2)}
+.btn-yolk{background:var(--yolk);color:var(--roast);box-shadow:0 10px 22px -12px rgba(170,110,10,.9)}
+.btn-yolk:hover{background:var(--yolk-2)}
+.btn-line{border-color:currentColor;background:transparent}
+.btn-line:hover{background:rgba(46,29,20,.06)}
+.btn-sm{min-height:44px;padding:.45rem .95rem;font-size:.92rem;border-radius:12px}
+.btn .two{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.btn .two small{font-weight:500;font-size:.82rem;opacity:.88;font-variant-numeric:tabular-nums}
+
+/* ---------- Chrome trim ---------- */
+.trim{height:10px;background:
+  linear-gradient(var(--t1,rgba(46,29,20,.18)),var(--t1,rgba(46,29,20,.18))) 0 0/100% 2px no-repeat,
+  linear-gradient(var(--t1,rgba(46,29,20,.18)),var(--t1,rgba(46,29,20,.18))) 0 100%/100% 2px no-repeat}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;isolation:isolate;background:
+  radial-gradient(760px 480px at 88% 18%,rgba(243,178,58,.30),transparent 62%),
+  radial-gradient(600px 420px at -8% 105%,rgba(169,211,191,.35),transparent 60%),
+  var(--paper)}
+.hero-grid{display:grid;gap:2rem;padding-top:clamp(2rem,6vw,4.25rem);padding-bottom:clamp(2.5rem,7vw,4.75rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-weight:800;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--jade-deep)}
+.eyebrow i{width:22px;height:2px;background:currentColor;flex:none;display:none}
+@media (min-width:600px){.eyebrow i{display:block}}
+h1{font-family:var(--serif);font-weight:400;line-height:.92;letter-spacing:-.01em;margin-top:.9rem}
+h1 .big{display:block;font-size:clamp(4.4rem,23vw,9.6rem);color:var(--roast)}
+h1 .big em{color:var(--ketchup);font-style:normal}
+h1 .sub{display:block;font-size:clamp(1.6rem,6.6vw,2.8rem);margin-top:.5rem;color:var(--roast-2);line-height:1.05}
+h1 .sub em{font-style:italic;color:var(--ketchup)}
+.lead{margin-top:1.15rem;font-size:clamp(1.05rem,1.7vw,1.2rem);max-width:44ch;color:var(--roast-2)}
+.status{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.3rem;font-weight:700;font-size:.95rem;background:var(--plate);border:1px solid rgba(46,29,20,.14);border-radius:999px;padding:.45rem .95rem .45rem .7rem;box-shadow:0 8px 20px -16px rgba(46,29,20,.6)}
+.status .dot{width:11px;height:11px;border-radius:50%;background:var(--jade-deep);box-shadow:0 0 0 0 rgba(45,101,83,.5);flex:none}
+.status.open .dot{animation:pulse 2.4s ease-out infinite}
+.status.closed .dot{background:var(--roast-soft)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(45,101,83,.45)}80%,100%{box-shadow:0 0 0 10px rgba(45,101,83,0)}}
+.hero-calls{display:grid;gap:.7rem;margin-top:1.4rem}
+@media (min-width:520px){.hero-calls{grid-template-columns:1fr 1fr;max-width:560px}}
+.hero-calls .btn{justify-content:flex-start;padding-left:1rem;padding-right:1.1rem}
+.cash-pill{display:flex;align-items:center;gap:.8rem;margin-top:1.1rem;max-width:560px;background:var(--butter);border:2px solid var(--ketchup);border-radius:16px;padding:.7rem .95rem;color:var(--roast)}
+.cash-pill svg{width:38px;height:38px;flex:none}
+.cash-pill b{display:block;font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.05;color:var(--ketchup)}
+.cash-pill span{display:block;font-size:.93rem;line-height:1.35;color:var(--roast-2)}
+.hero-art{position:relative;width:100%;max-width:500px;margin:0 auto}
+.hero-art svg{width:100%;height:auto;filter:drop-shadow(0 26px 28px rgba(46,29,20,.22))}
+.art-note{display:block;text-align:center;margin-top:.4rem;font-size:.74rem;letter-spacing:.05em;color:var(--roast-soft)}
+@media (min-width:940px){.hero-grid{grid-template-columns:1.08fr .92fr;align-items:center;gap:3rem}}
+
+/* entrance */
+.rise{opacity:0;transform:translateY(18px);animation:rise .9s var(--ease) forwards}
+.d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.26s}.d4{animation-delay:.37s}.d5{animation-delay:.48s}.d6{animation-delay:.58s}
+@keyframes rise{to{opacity:1;transform:none}}
+.slide-in{opacity:0;transform:translateY(16px) scale(.97);animation:slidein 1.2s var(--ease) .2s forwards}
+@keyframes slidein{to{opacity:1;transform:none}}
+
+/* art motion */
+.sun{transform-origin:240px 170px;animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.steam path{stroke-dasharray:70;stroke-dashoffset:70;animation:steam 4.2s ease-in-out infinite}
+.steam path:nth-child(2){animation-delay:1.4s}
+.steam path:nth-child(3){animation-delay:2.8s}
+@keyframes steam{0%{stroke-dashoffset:70;opacity:0}30%{opacity:.85}100%{stroke-dashoffset:-70;opacity:0}}
+.yolk{transform-box:fill-box;transform-origin:50% 50%;animation:wobble 5s ease-in-out infinite}
+.yolk.y2{animation-delay:-2.5s}
+@keyframes wobble{0%,100%{transform:scale(1,1)}50%{transform:scale(1.04,.96)}}
+.sizzle circle{animation:sizzle 2.2s ease-in-out infinite}
+.sizzle circle:nth-child(2){animation-delay:.7s}
+.sizzle circle:nth-child(3){animation-delay:1.4s}
+@keyframes sizzle{0%,100%{opacity:0;transform:translateY(0)}40%{opacity:.8}80%{opacity:0;transform:translateY(-10px)}}
+
+/* ---------- Cash band ---------- */
+.cashband{background:var(--ketchup);color:var(--plate);position:relative;overflow:hidden}
+.cashband .wrap{display:grid;gap:1rem;align-items:center;padding-top:1.5rem;padding-bottom:1.5rem}
+@media (min-width:760px){.cashband .wrap{grid-template-columns:auto 1fr auto;gap:1.6rem}}
+.cashband svg.bills{width:74px;height:56px;flex:none}
+.cashband h2{font-size:clamp(1.8rem,6vw,2.6rem);margin:0;max-width:none;color:var(--plate)}
+.cashband p{font-size:1.02rem;max-width:56ch;color:rgba(255,253,248,.92)}
+.cashband .btn{border-color:rgba(255,253,248,.7);color:var(--plate)}
+.cashband .btn:hover{background:rgba(255,253,248,.1)}
+
+/* ---------- Sections ---------- */
+.sec{position:relative;padding:clamp(3.5rem,8vw,6.25rem) 0}
+.kicker{display:inline-flex;align-items:center;gap:.5rem;font-weight:800;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--jade-deep)}
+.kicker::before{content:"";width:18px;height:2px;background:currentColor}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,6.4vw,3.5rem);line-height:1.02;letter-spacing:-.005em;margin-top:.8rem;max-width:20ch}
+h2 em{font-style:italic;color:var(--ketchup)}
+.sec-lead{margin-top:1rem;font-size:1.08rem;max-width:56ch;color:var(--roast-2)}
+.src{margin-top:1.1rem;font-size:.86rem;color:var(--roast-soft);max-width:70ch}
+
+/* ---------- Hours / guest check ---------- */
+.hours{background:var(--butter);overflow:hidden}
+.hours-grid{display:grid;gap:2.5rem;align-items:start}
+@media (min-width:900px){.hours-grid{grid-template-columns:.95fr 1.05fr;gap:3.5rem;align-items:center}}
+.notes{list-style:none;display:grid;gap:.9rem;margin-top:1.6rem}
+.notes li{display:grid;grid-template-columns:34px 1fr;gap:.8rem;align-items:start;font-size:1.02rem;line-height:1.45}
+.notes svg{width:34px;height:34px;padding:7px;border-radius:10px;background:var(--plate);color:var(--ketchup);box-shadow:0 6px 14px -10px rgba(46,29,20,.6)}
+.notes b{display:block}
+.notes span{color:var(--roast-soft);font-size:.95rem}
+
+.check{position:relative;background:var(--check);color:#22422f;border-radius:6px;padding:1.2rem 1.1rem 1.4rem;max-width:460px;width:100%;margin:0 auto;box-shadow:0 1px 0 rgba(0,0,0,.05),0 30px 50px -30px rgba(46,29,20,.6);transform:rotate(-1.2deg)}
+.check::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px;background:radial-gradient(circle at 6px 8px,var(--check) 6px,transparent 6.5px) 0 0/12px 8px repeat-x}
+.check-h{display:flex;justify-content:space-between;align-items:flex-end;gap:.5rem;border-bottom:2px solid var(--check-line);padding-bottom:.6rem}
+.check-h b{font-family:var(--serif);font-weight:400;font-size:1.7rem;line-height:1;color:#1f4a35}
+.check-h small{font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;text-align:right;line-height:1.3}
+.check table{width:100%;border-collapse:collapse;margin-top:.3rem;font-variant-numeric:tabular-nums}
+.check th,.check td{padding:.62rem .2rem;border-bottom:1px solid var(--check-line);text-align:left;font-size:1rem}
+.check th{font-weight:700;width:38%}
+.check td{text-align:right;font-weight:600;white-space:nowrap}
+.check tr.today th,.check tr.today td{background:linear-gradient(transparent 55%,rgba(243,178,58,.55) 55%,rgba(243,178,58,.55) 88%,transparent 88%)}
+.check tr.today th::after{content:" · today";font-weight:600;font-size:.8rem;color:#1f4a35;white-space:nowrap}
+@media (max-width:400px){.check tr.today th::after{content:none}.check th,.check td{font-size:.95rem}}
+.check .total{display:flex;justify-content:space-between;gap:1rem;margin-top:.9rem;font-weight:800;font-size:.95rem;border-top:2px solid var(--check-line);padding-top:.7rem}
+.stamp{position:relative;display:block;width:max-content;margin:1rem .3rem 0 auto;font-family:var(--sans);font-weight:900;font-size:1.05rem;letter-spacing:.16em;color:var(--ketchup);border:3px solid var(--ketchup);border-radius:8px;padding:.25rem .6rem;transform:rotate(-12deg);opacity:.85;mix-blend-mode:multiply;pointer-events:none}
+.js .stamp{opacity:0;transform:rotate(-12deg) scale(1.35)}
+.js .stamp.in{animation:thunk .5s var(--ease) .35s forwards}
+@keyframes thunk{60%{opacity:.9;transform:rotate(-12deg) scale(.94)}100%{opacity:.85;transform:rotate(-12deg) scale(1)}}
+
+/* ---------- Letterboard / menu ---------- */
+.menu{background:var(--paper)}
+.menu-head{display:grid;gap:1.6rem;align-items:end}
+@media (min-width:920px){.menu-head{grid-template-columns:1fr 1fr;gap:3rem}}
+.board{background:#1d1714;color:#f3ece0;border-radius:14px;padding:1.1rem 1rem 1.2rem;border:8px solid #6b4a33;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04),0 26px 44px -26px rgba(46,29,20,.8);background-image:repeating-linear-gradient(transparent 0 13px,rgba(255,255,255,.045) 13px 14px)}
+.board p{font-weight:800;text-transform:uppercase;letter-spacing:.14em;text-align:center;font-size:clamp(.9rem,3.6vw,1.15rem);line-height:1.9}
+.board p.hl{color:var(--yolk-2)}
+.board small{display:block;text-align:center;margin-top:.5rem;font-size:.7rem;letter-spacing:.08em;color:rgba(243,236,224,.6)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.3rem;list-style:none}
+.chips li{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;font-size:.92rem;background:var(--plate);border:1.5px solid rgba(46,29,20,.16);border-radius:999px;padding:.3rem .85rem}
+.chips li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--yolk)}
+
+.samples{display:grid;gap:1.2rem;margin-top:2.6rem}
+@media (min-width:820px){.samples{grid-template-columns:1fr 1fr}}
+.sample{position:relative;border:2px dashed rgba(46,29,20,.3);border-radius:var(--radius);padding:1.3rem 1.3rem 1rem;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(245,230,198,.45) 14px 28px)}
+.sample-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1rem}
+.sample-h h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.1}
+.flag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--roast);color:var(--butter);border-radius:6px;padding:.22rem .5rem}
+.sample ul{list-style:none;margin-top:.5rem}
+.sample li{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;padding:.75rem 0;border-bottom:1px dotted rgba(46,29,20,.3)}
+.sample li:last-child{border-bottom:0}
+.sample li b{font-style:italic;font-weight:600;color:var(--roast-soft)}
+.sample li span{color:var(--roast-soft);opacity:.8;font-variant-numeric:tabular-nums}
+.sample li small{grid-column:1/-1;color:var(--roast-soft);opacity:.85;font-size:.88rem}
+
+/* ---------- Visit ---------- */
+.visit{background:var(--roast);color:var(--butter)}
+.visit .kicker{color:var(--jade)}
+.visit h2{color:var(--plate)}
+.visit h2 em{color:var(--yolk-2)}
+.visit .sec-lead{color:rgba(245,230,198,.85)}
+.visit-grid{display:grid;gap:2rem;margin-top:2.2rem;align-items:stretch}
+@media (min-width:880px){.visit-grid{grid-template-columns:1fr 1fr;gap:2.5rem}}
+.card{background:var(--paper);color:var(--roast);border-radius:var(--radius);padding:1.4rem;display:flex;flex-direction:column;gap:1.1rem;box-shadow:0 30px 50px -30px rgba(0,0,0,.7)}
+.row{display:grid;grid-template-columns:24px 1fr;gap:.75rem;align-items:start}
+.row svg{width:22px;height:22px;color:var(--ketchup);margin-top:2px}
+.row b{display:block;font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;color:var(--roast-soft)}
+.row p,.row address{font-style:normal;font-size:1.06rem;font-weight:600;line-height:1.4}
+.row .muted{font-weight:500;color:var(--roast-soft);font-size:.95rem}
+.card-actions{display:grid;gap:.6rem;margin-top:auto;padding-top:.3rem}
+@media (min-width:400px){.card-actions{grid-template-columns:1fr 1fr}}
+.card-actions .btn{padding-left:.9rem;padding-right:.9rem}
+.mapart{position:relative;border-radius:var(--radius);overflow:hidden;background:#efe3c8;min-height:280px;box-shadow:0 30px 50px -30px rgba(0,0,0,.7)}
+.mapart svg{width:100%;height:100%;min-height:280px}
+.pin{transform-box:fill-box;transform-origin:50% 100%;animation:drop 3.6s var(--ease) infinite}
+@keyframes drop{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.mapart figcaption{position:absolute;left:.8rem;bottom:.7rem;font-size:.72rem;color:var(--roast-soft);background:rgba(251,244,230,.92);padding:.2rem .55rem;border-radius:999px}
+
+/* ---------- Claim ---------- */
+.claim{background:var(--jade-deep);color:var(--jade-2);text-align:center;overflow:hidden}
+.claim .kicker{color:var(--yolk-2)}
+.claim .kicker::before{display:none}
+.claim h2{margin-left:auto;margin-right:auto;max-width:22ch;color:var(--plate)}
+.claim p{max-width:56ch;margin:1.2rem auto 0;color:rgba(255,253,248,.88);font-size:1.06rem}
+.contact{display:inline-block;margin-top:1.8rem;font-family:var(--serif);font-size:clamp(1.1rem,3.6vw,1.5rem);background:var(--yolk);color:var(--roast);border-radius:16px;padding:.95rem 1.4rem;max-width:100%;overflow-wrap:anywhere;box-shadow:0 18px 36px -18px rgba(0,0,0,.7)}
+.claim ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:2rem}
+.claim li{border:1.5px solid rgba(255,253,248,.35);border-radius:999px;padding:.35rem .9rem;font-size:.9rem;color:var(--plate)}
+.claim .trim{--t1:rgba(255,253,248,.25);position:absolute;left:0;right:0;top:16px}
+
+/* ---------- Footer ---------- */
+footer{background:var(--roast);color:var(--butter);padding:2.8rem 0 2rem;font-size:.94rem}
+.foot{display:grid;gap:1.8rem}
+@media (min-width:820px){.foot{grid-template-columns:1.2fr 1fr 1fr}}
+.foot h4{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--yolk-2);margin-bottom:.5rem}
+.foot address{font-style:normal;opacity:.9}
+.foot a:not(.brand){display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:3px}
+.fine{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(245,230,198,.15);font-size:.8rem;opacity:.75;max-width:92ch}
+
+/* ---------- Reveal ---------- */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.r2{transition-delay:.12s}
+.js .reveal.r3{transition-delay:.24s}
+.js .check.reveal{transform:translateY(22px) rotate(-1.2deg)}
+.js .check.reveal.in{transform:rotate(-1.2deg)}
+
+@media (hover:none){.btn:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .rise,.slide-in,.js .reveal{opacity:1 !important;transform:none !important}
+  .js .check.reveal{transform:rotate(-1.2deg) !important}
+  .js .stamp{opacity:.85 !important;transform:rotate(-12deg) !important}
+  .steam path{stroke-dashoffset:0;opacity:.6}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- Concept banner (required) -->
+<div class="concept" role="note">
+  <div class="wrap">
+    <span>Website concept prepared for Sande's Restaurant. Not the business's official website.</span>
+    <a href="#claim">Get this site</a>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Sande's Restaurant, back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="#2e1d14"/>
+        <circle cx="32" cy="32" r="23" fill="#fbf4e6"/>
+        <path d="M17 33c0-9 6-14 13-13 4 .5 6 3 10 2.5 5-.6 8 3.5 7 9-1 7-7 11-15 11s-15-3-15-9.5z" fill="#fffdf8" stroke="#e7d7b8" stroke-width="1.2"/>
+        <circle cx="31" cy="32" r="7.5" fill="#f3b23a"/>
+        <circle cx="28.6" cy="29.6" r="2" fill="#fff" opacity=".7"/>
+      </svg>
+      <span>
+        <b>Sande's</b>
+        <small>Restaurant · Delray Beach</small>
+      </span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-red btn-sm nav-call" href="tel:+15612729104" aria-label="Call Sande's Restaurant at (561) 272-9104">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span class="short">Call</span><span class="long">(561) 272-9104</span>
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- ---------- Hero ---------- -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow rise d1"><i></i>Breakfast &amp; lunch · N Federal Hwy · Delray Beach</span>
+      <h1 id="hero-title" class="rise d2">
+        <span class="big">Sande<em>'</em>s</span>
+        <span class="sub">An old-fashioned diner, <em>right off the flattop.</em></span>
+      </h1>
+      <p class="lead rise d3">Eggs, bacon and coffee in the morning, then lunch, in a cozy neighborhood booth. Open every day from 6 in the morning until 2:45 in the afternoon.</p>
+      <div class="rise d4">
+        <span class="status" id="status" role="status"><span class="dot" aria-hidden="true"></span><span id="status-text">Open daily · 6:00 AM – 2:45 PM</span></span>
+      </div>
+      <div class="hero-calls rise d5">
+        <a class="btn btn-red" href="tel:+15612729104">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          <span class="two">Call the diner<small>(561) 272-9104</small></span>
+        </a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Sande%27s+Restaurant+1717+N+Federal+Hwy+Delray+Beach+FL+33483" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <span class="two">Get directions<small>1717 N Federal Hwy</small></span>
+        </a>
+      </div>
+      <div class="cash-pill rise d6">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="3" y="12" width="38" height="24" rx="3" fill="#2d6553"/>
+          <rect x="7" y="16" width="38" height="24" rx="3" fill="#a9d3bf" stroke="#2d6553" stroke-width="2"/>
+          <circle cx="26" cy="28" r="6" fill="none" stroke="#2d6553" stroke-width="2"/>
+          <path d="M26 25v6M24.3 26.3c0-.8.8-1.3 1.7-1.3s1.7.5 1.7 1.3-.8 1.2-1.7 1.4-1.7.6-1.7 1.4.8 1.3 1.7 1.3 1.7-.5 1.7-1.3" fill="none" stroke="#2d6553" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <span><b>Cash only</b><span>Cards aren't accepted. Bring cash for your check.</span></span>
+      </div>
+    </div>
+
+    <figure class="hero-art slide-in">
+      <svg viewBox="0 0 480 380" role="img" aria-label="Illustration: a diner plate of two sunny-side-up eggs, bacon and toast beside a mug of coffee">
+        <!-- morning sun -->
+        <g class="sun" opacity=".9">
+          <circle cx="240" cy="170" r="148" fill="#f5e6c6"/>
+          <g stroke="#f3b23a" stroke-width="3" stroke-linecap="round" opacity=".55">
+            <path d="M240 6v20M240 314v20M76 170h20M384 170h20M124 54l14 14M342 272l14 14M356 54l-14 14M138 272l-14 14"/>
+          </g>
+          <circle cx="240" cy="170" r="148" fill="none" stroke="#efd9a8" stroke-width="2" stroke-dasharray="2 10"/>
+        </g>
+        <!-- counter -->
+        <rect x="0" y="292" width="480" height="88" rx="6" fill="#4a3023"/>
+        <rect x="0" y="292" width="480" height="8" fill="#c9b79c"/>
+        <rect x="0" y="300" width="480" height="3" fill="#8f7a62"/>
+        <!-- plate shadow + plate -->
+        <ellipse cx="200" cy="300" rx="150" ry="26" fill="#2e1d14" opacity=".25"/>
+        <ellipse cx="200" cy="270" rx="160" ry="52" fill="#fffdf8"/>
+        <ellipse cx="200" cy="270" rx="160" ry="52" fill="none" stroke="#e7d7b8" stroke-width="2"/>
+        <ellipse cx="200" cy="268" rx="118" ry="36" fill="none" stroke="#efe3c8" stroke-width="2"/>
+        <ellipse cx="200" cy="270" rx="152" ry="47" fill="none" stroke="#2d6553" stroke-width="2.5" opacity=".55"/>
+        <!-- toast -->
+        <g transform="translate(250 212) rotate(10)">
+          <path d="M0 18c0-14 10-22 26-22s28 8 28 22v38H0z" fill="#b97a3c"/>
+          <path d="M5 20c0-11 8-17 21-17s23 6 23 17v31H5z" fill="#e2b06c"/>
+          <rect x="18" y="20" width="16" height="11" rx="2" fill="#f7e29a"/>
+        </g>
+        <!-- bacon -->
+        <g>
+          <path d="M92 262c14-10 26 6 42-4s28 4 44-6" fill="none" stroke="#9a3a26" stroke-width="13" stroke-linecap="round"/>
+          <path d="M92 262c14-10 26 6 42-4s28 4 44-6" fill="none" stroke="#e8a189" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9"/>
+          <path d="M96 284c14-9 26 6 42-3s28 4 44-6" fill="none" stroke="#a8432c" stroke-width="13" stroke-linecap="round"/>
+          <path d="M96 284c14-9 26 6 42-3s28 4 44-6" fill="none" stroke="#efb19b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 12"/>
+        </g>
+        <!-- eggs -->
+        <path d="M120 236c-6-16 10-28 30-26 14 1 20-6 34-2 18 5 18 22 8 32-9 9-26 9-40 8-16-1-28-2-32-12z" fill="#fffefa" stroke="#efe6d4" stroke-width="1.5"/>
+        <path d="M190 226c-2-14 14-22 30-18 12 3 22-2 32 6 12 10 2 26-14 28-14 2-24 4-36 0-8-3-11-9-12-16z" fill="#fffefa" stroke="#efe6d4" stroke-width="1.5"/>
+        <g class="yolk"><circle cx="156" cy="226" r="15" fill="#f3b23a"/><circle cx="151" cy="221" r="4.5" fill="#fff" opacity=".55"/></g>
+        <g class="yolk y2"><circle cx="223" cy="221" r="14" fill="#f2a92a"/><circle cx="218" cy="216" r="4.2" fill="#fff" opacity=".55"/></g>
+        <g fill="#2e1d14" opacity=".35"><circle cx="176" cy="240" r="1.3"/><circle cx="182" cy="236" r="1.1"/><circle cx="238" cy="232" r="1.2"/><circle cx="244" cy="226" r="1"/></g>
+        <!-- mug -->
+        <g transform="translate(362 176)">
+          <ellipse cx="38" cy="120" rx="54" ry="12" fill="#2e1d14" opacity=".25"/>
+          <path d="M70 40c22-2 30 10 28 24-2 15-14 22-30 22" fill="none" stroke="#8fc0a8" stroke-width="11" stroke-linecap="round"/>
+          <path d="M0 18h76v74c0 14-12 24-26 24H26C12 116 0 106 0 92z" fill="#a9d3bf"/>
+          <path d="M8 26h8v80c-6-3-8-8-8-14z" fill="#cfe7da" opacity=".8"/>
+          <ellipse cx="38" cy="18" rx="38" ry="9" fill="#8fc0a8"/>
+          <ellipse cx="38" cy="19" rx="32" ry="6.5" fill="#4a2a17"/>
+          <ellipse cx="32" cy="18" rx="10" ry="2" fill="#7a4c2c" opacity=".7"/>
+          <g class="steam" fill="none" stroke="#b9a58a" stroke-width="4" stroke-linecap="round">
+            <path d="M22 4c-8-12 8-18 0-32s6-20 2-30"/>
+            <path d="M40 0c-8-12 8-18 0-32s6-20 2-30"/>
+            <path d="M58 4c-8-12 8-18 0-32s6-20 2-30"/>
+          </g>
+        </g>
+        <!-- griddle sizzle -->
+        <g class="sizzle" fill="#f3b23a"><circle cx="110" cy="206" r="3"/><circle cx="276" cy="196" r="2.4"/><circle cx="196" cy="190" r="2"/></g>
+      </svg>
+      <figcaption class="art-note">Illustration · your own food photos go here</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ---------- Cash-only band ---------- -->
+<section class="cashband" aria-labelledby="cash-title">
+  <div class="wrap">
+    <svg class="bills" viewBox="0 0 74 56" aria-hidden="true">
+      <rect x="2" y="4" width="58" height="34" rx="4" fill="#8e2c1e"/>
+      <rect x="9" y="12" width="60" height="36" rx="4" fill="#fbf4e6"/>
+      <rect x="13" y="16" width="52" height="28" rx="2" fill="none" stroke="#b23a28" stroke-width="1.6" stroke-dasharray="3 3"/>
+      <circle cx="39" cy="30" r="8" fill="none" stroke="#b23a28" stroke-width="2"/>
+      <text x="39" y="35" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#b23a28">$</text>
+    </svg>
+    <div>
+      <h2 id="cash-title">Cash only, every day.</h2>
+      <p>Sande's doesn't take cards. Please bring cash when you come in.</p>
+    </div>
+    <a class="btn btn-line" href="#visit">Plan your visit</a>
+  </div>
+</section>
+
+<!-- ---------- Hours ---------- -->
+<section class="sec hours" id="hours" aria-labelledby="hours-title">
+  <div class="wrap hours-grid">
+    <div>
+      <span class="kicker reveal">Hours</span>
+      <h2 id="hours-title" class="reveal">Breakfast and lunch, <em>seven days a week.</em></h2>
+      <p class="sec-lead reveal r2">The griddle is on from 6:00 AM and the doors close at 2:45 PM, every day of the week. Sande's serves breakfast and lunch only.</p>
+      <ul class="notes reveal r3">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg>
+          <span><b>Cash only</b>Cards aren't accepted.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.6 2.7-6 6-6s6 2.4 6 6M15 14.4c3 0 6 1.8 6 5.6"/></svg>
+          <span><b>Busiest on weekends</b>Expect a crowd at peak times, especially Saturday and Sunday.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
+          <span><b>Parking</b>Available nearby, but it can fill up quickly.</span>
+        </li>
+      </ul>
+      <p class="src reveal">Hours from Sande's public YellowPages listing; payment, meals and crowd notes from its public Atly listing (both checked Dec 3, 2026). Holiday hours to be confirmed with Sande's.</p>
+    </div>
+
+    <div class="check reveal r2" aria-labelledby="check-title">
+      <div class="check-h">
+        <b id="check-title">Sande's</b>
+        <small>Hours<br>Mon – Sun</small>
+      </div>
+      <table>
+        <caption class="vh">Opening hours by day</caption>
+        <tbody id="hours-rows">
+          <tr data-day="1"><th scope="row">Monday</th><td>6:00 AM – 2:45 PM</td></tr>
+          <tr data-day="2"><th scope="row">Tuesday</th><td>6:00 AM – 2:45 PM</td></tr>
+          <tr data-day="3"><th scope="row">Wednesday</th><td>6:00 AM – 2:45 PM</td></tr>
+          <tr data-day="4"><th scope="row">Thursday</th><td>6:00 AM – 2:45 PM</td></tr>
+          <tr data-day="5"><th scope="row">Friday</th><td>6:00 AM – 2:45 PM</td></tr>
+          <tr data-day="6"><th scope="row">Saturday</th><td>6:00 AM – 2:45 PM</td></tr>
+          <tr data-day="0"><th scope="row">Sunday</th><td>6:00 AM – 2:45 PM</td></tr>
+        </tbody>
+      </table>
+      <div class="total"><span>Breakfast &amp; lunch</span><span>Every day</span></div>
+      <span class="stamp" aria-hidden="true">CASH ONLY</span>
+    </div>
+  </div>
+</section>
+
+<!-- ---------- Menu ---------- -->
+<section class="sec menu" id="menu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <div class="menu-head">
+      <div>
+        <span class="kicker reveal">On the griddle</span>
+        <h2 id="menu-title" class="reveal">Diner breakfast, <em>then lunch.</em></h2>
+        <p class="sec-lead reveal r2">An old-fashioned diner with a classic flattop grill and booths. Here's what Sande's is listed for today; the full menu goes right below once Sande's shares it.</p>
+        <ul class="chips reveal r3" aria-label="Listed for">
+          <li>Breakfast</li><li>Eggs</li><li>Bacon</li><li>Coffee</li><li>Lunch</li><li>American diner food</li>
+        </ul>
+      </div>
+      <div class="board reveal r2" role="img" aria-label="Letter board sign: Sande's. Breakfast and lunch. Eggs, bacon, coffee. Open 6 AM to 2:45 PM. Cash only.">
+        <p class="hl">Sande's</p>
+        <p>Breakfast · Lunch</p>
+        <p>Eggs · Bacon · Coffee</p>
+        <p class="hl">Open 6 AM – 2:45 PM</p>
+        <p>Cash only</p>
+        <small>Letter board illustration</small>
+      </div>
+    </div>
+
+    <div class="samples">
+      <div class="sample reveal">
+        <div class="sample-h"><h3>Breakfast (sample layout)</h3><span class="flag">Sample</span></div>
+        <ul>
+          <li><b>Dish name</b><span>$00</span><small>Short description to come from Sande's menu</small></li>
+          <li><b>Dish name</b><span>$00</span><small>Short description to come from Sande's menu</small></li>
+          <li><b>Dish name</b><span>$00</span><small>Short description to come from Sande's menu</small></li>
+          <li><b>Dish name</b><span>$00</span><small>Short description to come from Sande's menu</small></li>
+        </ul>
+      </div>
+      <div class="sample reveal r2">
+        <div class="sample-h"><h3>Lunch (sample layout)</h3><span class="flag">Sample</span></div>
+        <ul>
+          <li><b>Dish name</b><span>$00</span><small>Short description to come from Sande's menu</small></li>
+          <li><b>Dish name</b><span>$00</span><small>Short description to come from Sande's menu</small></li>
+          <li><b>Dish name</b><span>$00</span><small>Short description to come from Sande's menu</small></li>
+          <li><b>Dish name</b><span>$00</span><small>Short description to come from Sande's menu</small></li>
+        </ul>
+      </div>
+    </div>
+    <p class="src reveal">Menu (sample layout): dish names, descriptions and prices are placeholders until Sande's provides its menu. Categories above are from Sande's public Atly and YellowPages listings.</p>
+  </div>
+</section>
+
+<!-- ---------- Visit ---------- -->
+<section class="sec visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <span class="kicker reveal">Visit</span>
+    <h2 id="visit-title" class="reveal">Pull up a chair on <em>North Federal.</em></h2>
+    <p class="sec-lead reveal r2">Call ahead with a question, or tap for directions straight to the door.</p>
+
+    <div class="visit-grid">
+      <div class="card reveal">
+        <div class="row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <div><b>Address</b><address>1717 N Federal Hwy<br>Delray Beach, FL 33483</address></div>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <div><b>Hours</b><p>Every day, 6:00 AM – 2:45 PM</p><p class="muted">Breakfast and lunch only</p></div>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>
+          <div><b>Payment</b><p>Cash only</p><p class="muted">Cards aren't accepted</p></div>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          <div><b>Phone</b><p>(561) 272-9104</p></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-red" href="tel:+15612729104">Call now</a>
+          <a class="btn btn-roast" href="https://www.google.com/maps/search/?api=1&amp;query=Sande%27s+Restaurant+1717+N+Federal+Hwy+Delray+Beach+FL+33483" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </div>
+
+      <figure class="mapart reveal r2">
+        <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Stylized map illustration showing Sande's on North Federal Highway">
+          <rect width="520" height="340" fill="#efe3c8"/>
+          <g fill="#e6d6b4">
+            <rect x="24" y="22" width="150" height="88" rx="8"/><rect x="24" y="130" width="150" height="70" rx="8"/><rect x="24" y="220" width="150" height="100" rx="8"/>
+            <rect x="322" y="22" width="174" height="120" rx="8"/><rect x="322" y="162" width="174" height="64" rx="8"/><rect x="322" y="246" width="174" height="74" rx="8"/>
+          </g>
+          <g fill="#cfe7da"><rect x="40" y="236" width="70" height="44" rx="22"/><rect x="380" y="40" width="90" height="50" rx="25"/></g>
+          <path d="M0 120h520M0 236h520" stroke="#fbf4e6" stroke-width="14"/>
+          <rect x="196" y="0" width="104" height="340" fill="#fbf4e6"/>
+          <path d="M248 0v340" stroke="#f3b23a" stroke-width="3" stroke-dasharray="14 12"/>
+          <text x="216" y="170" text-anchor="middle" transform="rotate(-90 216 170)" font-family="Libre Franklin,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="2.5" fill="#74594a">N FEDERAL HWY</text>
+          <g class="pin">
+            <ellipse cx="318" cy="186" rx="12" ry="4" fill="#2e1d14" opacity=".25"/>
+            <path d="M318 184s-24-22-24-40a24 24 0 0 1 48 0c0 18-24 40-24 40z" fill="#b23a28"/>
+            <circle cx="318" cy="144" r="9" fill="#fbf4e6"/>
+          </g>
+          <g transform="translate(254 214)">
+            <rect x="0" y="-18" width="128" height="30" rx="8" fill="#2e1d14"/>
+            <text x="64" y="2" text-anchor="middle" font-family="DM Serif Display,Georgia,serif" font-size="16" fill="#fbf4e6">Sande's · 1717</text>
+          </g>
+          <g transform="translate(470 290)" fill="none" stroke="#74594a" stroke-width="2"><circle r="18"/><path d="M0-12l5 12-5-3-5 3z" fill="#74594a"/></g>
+        </svg>
+        <figcaption>Illustration, not to scale</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ---------- Claim ---------- -->
+<section class="sec claim" id="claim" aria-labelledby="claim-title">
+  <div class="trim" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="kicker reveal">For Sande's Restaurant</span>
+    <h2 id="claim-title" class="reveal">Like this design? It can be live on your own domain this week.</h2>
+    <p class="reveal">This concept was built only from Sande's public listings. We'd add your real menu, your holiday hours and photos of your own plates, then put it on a web address in your name so people know the hours and to bring cash before they come in.</p>
+    <div class="contact reveal"><span data-agency-contact>Prepared by Axiom Digital Solutions. Questions? Just reply to the person who shared this link with you.</span></div>
+    <ul class="reveal">
+      <li>Menu you can update</li><li>Hours &amp; cash-only notice</li><li>Tap-to-call &amp; directions</li><li>Works on any phone</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="Back to top">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#f5e6c6"/><circle cx="32" cy="32" r="23" fill="#fbf4e6"/><circle cx="31" cy="32" r="9" fill="#f3b23a"/></svg>
+          <b>Sande's Restaurant</b>
+        </a>
+        <p style="margin-top:.6rem;opacity:.85">Breakfast &amp; lunch diner in Delray Beach. Cash only.</p>
+      </div>
+      <div>
+        <h4>Find us</h4>
+        <address>1717 N Federal Hwy<br>Delray Beach, FL 33483</address>
+        <a href="tel:+15612729104">(561) 272-9104</a>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Monday – Sunday<br>6:00 AM – 2:45 PM</p>
+      </div>
+    </div>
+    <p class="fine">Website concept prepared for Sande's Restaurant. Not the business's official website. Address, phone, hours and payment method are from Sande's public YellowPages listing; cash-only, breakfast-and-lunch, weekend-crowd and parking notes and the diner description are from its public Atly listing (both checked December 3, 2026). Menu items and prices are sample placeholders to be confirmed with Sande's. All artwork is illustration; no photos of the business are used.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  document.documentElement.classList.add('js');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Open / closed status in Delray Beach time (hours: every day 6:00-14:45)
+  try {
+    const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+    const get = t => (parts.find(p => p.type === t) || {}).value;
+    const days = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+    const day = days[get('weekday')];
+    const mins = (parseInt(get('hour'), 10) % 24) * 60 + parseInt(get('minute'), 10);
+    const status = document.getElementById('status');
+    const text = document.getElementById('status-text');
+    if (mins >= 360 && mins < 885) {
+      status.classList.add('open');
+      text.textContent = 'Open now · until 2:45 PM';
+    } else {
+      status.classList.add('closed');
+      text.textContent = mins < 360 ? 'Closed now · opens today at 6:00 AM' : 'Closed now · opens tomorrow at 6:00 AM';
+    }
+    const row = document.querySelector('#hours-rows tr[data-day="' + day + '"]');
+    if (row) row.classList.add('today');
+  } catch (e) { /* keep static hours text */ }
+
+  const els = document.querySelectorAll('.reveal, .stamp');
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+    els.forEach(el => io.observe(el));
+  }
+})();
+</script>
+</body>
+</html>
