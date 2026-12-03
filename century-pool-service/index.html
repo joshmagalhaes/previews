@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Century Pool Service, Inc. | Website concept</title>
+<meta name="description" content="Website concept for Century Pool Service, Inc., a pool service and repair company in Boynton Beach, FL. Call (561) 737-8605 or send a service request.">
+<meta name="theme-color" content="#0b5f78">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b5f78'/%3E%3Ccircle cx='32' cy='26' r='10' fill='%23ffc857'/%3E%3Cpath d='M8 40c6-5 10-5 16 0s10 5 16 0 10-5 16 0' fill='none' stroke='%237fe3ea' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --sand:#f8f4ec;
+  --sand-2:#efe8da;
+  --paper:#ffffff;
+  --ink:#0a2533;
+  --ink-2:#2e4a58;
+  --muted:#557080;
+  --line:rgba(10,37,51,.12);
+  --deep:#06374b;
+  --pool:#0b5f78;
+  --aqua:#1aa7bd;
+  --aqua-hi:#7fe3ea;
+  --foam:#e6f8f8;
+  --sun:#ffc857;
+  --sun-deep:#f2a93b;
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --gutter:clamp(16px, 4.5vw, 48px);
+  --ease:cubic-bezier(.2,.75,.15,1);
+  --tile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='22'%3E%3Crect width='88' height='22' fill='%23f8f4ec'/%3E%3Crect x='1' y='1' width='20' height='20' rx='2' fill='%230b5f78'/%3E%3Crect x='23' y='1' width='20' height='20' rx='2' fill='%231aa7bd'/%3E%3Crect x='45' y='1' width='20' height='20' rx='2' fill='%2306374b'/%3E%3Crect x='67' y='1' width='20' height='20' rx='2' fill='%2350c6d3'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{background:var(--sand);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+svg{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--sun);color:var(--ink)}
+:focus-visible{outline:3px solid var(--sun-deep);outline-offset:3px;border-radius:6px}
+
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding-left:max(var(--gutter),env(safe-area-inset-left,0px));padding-right:max(var(--gutter),env(safe-area-inset-right,0px))}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--pool);display:inline-flex;align-items:center;gap:.6rem}
+.eyebrow::before{content:"";width:28px;height:8px;border-radius:2px;background:var(--tile);background-size:auto 8px;flex:none}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;line-height:1.05;font-variation-settings:"opsz" 120}
+h2{font-size:clamp(2rem,5vw,3.3rem);margin-top:.8rem}
+h2 em,h1 em{font-style:italic;font-weight:500;padding-right:.06em}
+.lead{color:var(--ink-2);font-size:clamp(1.02rem,1.5vw,1.15rem);max-width:58ch;margin-top:1rem}
+.sample{display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;font-weight:600;color:#7a5a12;background:#fff3d4;border:1px dashed #e0b24f;border-radius:12px;padding:.3rem .75rem;line-height:1.35}
+.sample::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sun-deep);flex:none}
+.note{font-size:.86rem;color:var(--muted);margin-top:1rem;max-width:70ch}
+
+/* ---------- concept banner ---------- */
+.concept{background:var(--ink);color:#eaf6f8;font-size:.82rem;line-height:1.35}
+.concept .wrap{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:44px;padding-top:6px;padding-bottom:6px}
+.concept p{flex:1;min-width:0}
+.concept a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 .2rem;font-weight:700;color:var(--sun);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:52px;padding:.8rem 1.45rem;border-radius:14px;font-weight:700;font-size:1rem;text-decoration:none;border:0;cursor:pointer;font-family:var(--sans);transition:transform .3s var(--ease),box-shadow .3s,background .3s;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-sun{background:var(--sun);color:var(--ink);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 12px 28px -12px rgba(242,169,59,.9)}
+.btn-sun:hover{transform:translateY(-2px);background:#ffd47a}
+.btn-ghost{color:#fff;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.btn-pool{background:var(--pool);color:#fff;box-shadow:0 12px 26px -14px rgba(6,55,75,.9)}
+.btn-pool:hover{background:var(--deep);transform:translateY(-2px)}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:40;background:rgba(248,244,236,.88);backdrop-filter:blur(12px) saturate(150%);-webkit-backdrop-filter:blur(12px) saturate(150%);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:.8rem;height:62px}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;min-height:44px;min-width:0}
+.brand svg{width:34px;height:34px;flex:none}
+.brand b{display:block;font-family:var(--serif);font-weight:600;font-size:1.12rem;line-height:1;white-space:nowrap;letter-spacing:-.01em}
+.brand small{display:block;font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:4px;white-space:nowrap}
+.nav ul{display:none;list-style:none;gap:1.8rem}
+.nav ul a{text-decoration:none;font-size:.93rem;font-weight:600;color:var(--ink-2);display:inline-flex;min-height:44px;align-items:center}
+.nav ul a:hover{color:var(--pool)}
+.nav-call{min-height:44px;padding:.45rem .95rem;font-size:.9rem;border-radius:12px}
+.nav-call .long{display:none}
+@media (min-width:980px){.nav ul{display:flex}}
+@media (min-width:430px){.nav-call .long{display:inline}.nav-call .short{display:none}}
+@media (max-width:359px){.brand small{display:none}.brand b{font-size:1.02rem}}
+
+/* ---------- hero: looking down into the pool ---------- */
+.hero{position:relative;overflow:hidden;isolation:isolate;color:#fff;
+  background:
+    radial-gradient(42% 40% at 88% 6%,rgba(255,222,140,.55),transparent 70%),
+    radial-gradient(70% 70% at 15% 100%,rgba(6,55,75,.85),transparent 70%),
+    linear-gradient(165deg,#36c3d0 0%,#1aa7bd 26%,#0b7d97 58%,#06506a 100%)}
+.caustics{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.scrim{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(4,44,61,.38),rgba(4,44,61,.12) 45%,rgba(4,44,61,.35))}
+@media (min-width:980px){.scrim{background:linear-gradient(90deg,rgba(4,44,61,.62) 0%,rgba(4,44,61,.35) 45%,rgba(4,44,61,0) 70%)}}
+.caustics .layer{position:absolute;left:-25%;top:-25%;width:150%;height:150%;will-change:transform}
+.caustics .layer svg{width:100%;height:100%}
+.caustics .l1{mix-blend-mode:soft-light;opacity:.6;animation:drift1 26s ease-in-out infinite alternate}
+.caustics .l2{mix-blend-mode:overlay;opacity:.28;animation:drift2 34s ease-in-out infinite alternate}
+@keyframes drift1{from{transform:translate3d(0,0,0) rotate(0deg)}to{transform:translate3d(6%,4%,0) rotate(2deg)}}
+@keyframes drift2{from{transform:translate3d(4%,3%,0) scale(1.08)}to{transform:translate3d(-5%,-2%,0) scale(1.02)}}
+.sunglint{position:absolute;right:-8%;top:-18%;width:min(560px,90vw);aspect-ratio:1;border-radius:50%;z-index:-1;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,246,214,.75) 0%,rgba(255,214,120,.25) 30%,transparent 62%);animation:glint 9s ease-in-out infinite alternate}
+@keyframes glint{from{opacity:.75;transform:scale(.96)}to{opacity:1;transform:scale(1.04)}}
+
+.hero-grid{display:grid;gap:clamp(2rem,4vw,3.5rem);padding-top:clamp(2.4rem,6vw,4.8rem);padding-bottom:clamp(3rem,6vw,4.6rem);align-items:start}
+@media (min-width:980px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+.hero .eyebrow{color:#e9fbfb;text-shadow:0 1px 8px rgba(4,44,61,.5)}
+.req .eyebrow{color:var(--pool);text-shadow:none}
+.hero h1{font-size:clamp(2.55rem,7.2vw,5rem);margin-top:1rem;max-width:13ch;text-shadow:0 2px 30px rgba(6,55,75,.35)}
+.hero h1 em{color:var(--sun)}
+.hero .lead{color:#fff;max-width:46ch;text-shadow:0 1px 14px rgba(4,44,61,.55)}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.7rem}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem;list-style:none}
+.facts li{display:inline-flex;align-items:center;gap:.45rem;padding:.42rem .8rem;border-radius:999px;background:rgba(6,55,75,.34);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);font-size:.86rem;color:rgba(255,255,255,.92);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.facts b{color:#fff}
+.facts svg{width:15px;height:15px;flex:none}
+.hero-src{font-size:.78rem;color:rgba(255,255,255,.88);text-shadow:0 1px 8px rgba(4,44,61,.6);margin-top:.8rem;max-width:56ch}
+@media (max-width:420px){.cta-row .btn{flex:1 1 100%}}
+
+/* ---------- request card (centerpiece) ---------- */
+.req{position:relative;background:var(--paper);color:var(--ink);border-radius:22px;padding:clamp(1.25rem,3vw,2rem);box-shadow:0 40px 80px -36px rgba(3,30,42,.75),0 0 0 1px rgba(255,255,255,.4)}
+.req::before{content:"";position:absolute;left:22px;right:22px;top:0;height:8px;border-radius:0 0 4px 4px;background:var(--tile);background-size:auto 8px}
+.req-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+.req h2{font-size:clamp(1.55rem,3.2vw,2.05rem);margin-top:.35rem}
+.req .sub{font-size:.95rem;color:var(--ink-2);margin-top:.45rem}
+.req .badge{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:var(--foam);color:var(--pool)}
+.req .badge svg{width:26px;height:26px}
+form{margin-top:1.2rem;display:grid;gap:.95rem}
+.row2{display:grid;gap:.95rem}
+@media (min-width:560px){.row2{grid-template-columns:1fr 1fr}}
+label,.legend{display:block;font-size:.84rem;font-weight:700;color:var(--ink);margin-bottom:.35rem}
+.opt{font-weight:500;color:var(--muted)}
+input[type=text],input[type=tel],select,textarea{width:100%;min-height:48px;padding:.7rem .85rem;border:1.5px solid #cfdde2;border-radius:12px;background:#fbfdfd;font:inherit;font-size:1rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+textarea{min-height:76px;resize:vertical}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 8l5 5 5-5' fill='none' stroke='%230b5f78' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .8rem center;background-size:18px;padding-right:2.4rem}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(26,167,189,.18)}
+fieldset{border:0;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chips label{margin:0;position:relative}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:.5rem .9rem;border-radius:12px;border:1.5px solid #cfdde2;background:#fbfdfd;font-weight:600;font-size:.92rem;color:var(--ink-2);cursor:pointer;transition:all .2s var(--ease)}
+.chips span i{width:9px;height:9px;border-radius:50%;background:var(--c,#1aa7bd);flex:none}
+.chips input:checked + span{border-color:var(--pool);background:var(--pool);color:#fff}
+.chips input:checked + span i{background:#fff}
+.chips input:focus-visible + span{outline:3px solid var(--sun-deep);outline-offset:2px}
+.chips span:hover{border-color:var(--aqua)}
+.submit{width:100%;margin-top:.2rem}
+.form-foot{font-size:.8rem;color:var(--muted);text-align:center}
+.demo-msg{display:none;align-items:flex-start;gap:.7rem;padding:.9rem 1rem;border-radius:14px;background:#fff3d4;border:1.5px dashed #e0b24f;color:#4d3a08;font-weight:600;font-size:.95rem}
+.demo-msg.show{display:flex;animation:pop .5s var(--ease)}
+.demo-msg svg{width:22px;height:22px;flex:none;color:var(--sun-deep);margin-top:1px}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* waterline tile band */
+.waterline{height:22px;background:var(--tile);background-size:auto 22px;position:relative}
+.waterline::before{content:"";position:absolute;left:0;right:0;top:-1px;height:4px;background:linear-gradient(90deg,rgba(255,255,255,.0),rgba(255,255,255,.7),rgba(255,255,255,0));opacity:.8}
+
+/* ---------- sections ---------- */
+.section{padding:clamp(3.6rem,8vw,6.5rem) 0}
+.sec-head{max-width:760px}
+.svc h3,.steps h3,.c-card h3,.req h2{font-variation-settings:"opsz" 36;letter-spacing:-.005em}
+
+/* services */
+.svc-grid{display:grid;gap:1rem;margin-top:2.2rem}
+@media (min-width:760px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc{position:relative;background:var(--paper);border-radius:20px;padding:1.6rem 1.5rem 1.5rem;box-shadow:0 1px 0 var(--line),0 24px 40px -34px rgba(10,37,51,.5);overflow:hidden}
+.svc .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--foam);color:var(--pool)}
+.svc .ic svg{width:30px;height:30px}
+.svc h3{font-size:1.45rem;margin-top:1.1rem}
+.svc p{color:var(--ink-2);margin-top:.45rem;font-size:.98rem}
+.svc ul{list-style:none;margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.svc li{font-size:.82rem;font-weight:600;color:var(--pool);background:var(--foam);border-radius:999px;padding:.25rem .65rem}
+.svc::after{content:"";position:absolute;right:-30px;bottom:-30px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(26,167,189,.12),transparent 70%)}
+.svc-cta{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1.6rem}
+
+/* steps */
+.how{background:var(--sand-2)}
+.steps{display:grid;gap:1rem;margin-top:2.2rem;counter-reset:s;list-style:none}
+@media (min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{position:relative;padding:1.4rem 1.3rem 1.3rem;border-radius:18px;background:rgba(255,255,255,.65);border:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--pool);color:#fff;font-family:var(--serif);font-weight:600;font-size:1.15rem}
+.steps h3{font-size:1.25rem;margin-top:.9rem}
+.steps p{color:var(--ink-2);font-size:.96rem;margin-top:.35rem}
+
+/* area */
+.area-grid{display:grid;gap:2rem;align-items:center;margin-top:2.2rem}
+@media (min-width:900px){.area-grid{grid-template-columns:1.1fr .9fr}}
+.map{position:relative;border-radius:24px;overflow:hidden;background:linear-gradient(180deg,#f1ead9,#e8dfc8);box-shadow:inset 0 0 0 1px var(--line)}
+.map svg{width:100%;height:auto}
+.pulse{transform-box:fill-box;transform-origin:center;animation:ring 3.2s ease-out infinite}
+.pulse.p2{animation-delay:1.6s}
+@keyframes ring{from{transform:scale(.4);opacity:.75}to{transform:scale(2.4);opacity:0}}
+.wave-line{animation:waveShift 8s linear infinite}
+@keyframes waveShift{from{transform:translateY(0)}50%{transform:translateY(6px)}to{transform:translateY(0)}}
+.towns{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem;list-style:none}
+.towns li{padding:.4rem .8rem;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-weight:600;font-size:.9rem;color:var(--ink-2)}
+.towns li.home{background:var(--pool);color:#fff;border-color:var(--pool)}
+.office{margin-top:1.4rem;padding:1.1rem 1.2rem;border-radius:16px;background:var(--paper);border:1.5px dashed #e0b24f;display:flex;gap:.9rem;align-items:flex-start}
+.office svg{width:26px;height:26px;flex:none;color:var(--sun-deep);margin-top:2px}
+.office b{display:block}
+.office p{font-size:.92rem;color:var(--ink-2);margin-top:.2rem}
+
+/* contact + hours */
+.contact{background:var(--deep);color:#eaf6f8;position:relative;overflow:hidden;isolation:isolate}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 80% at 100% 0%,rgba(26,167,189,.35),transparent 70%),radial-gradient(50% 60% at 0% 100%,rgba(255,200,87,.12),transparent 70%)}
+.contact .eyebrow{color:var(--aqua-hi)}
+.contact h2{color:#fff}
+.contact .lead{color:rgba(234,246,248,.85)}
+.c-grid{display:grid;gap:1rem;margin-top:2.2rem}
+@media (min-width:860px){.c-grid{grid-template-columns:repeat(3,1fr)}}
+.c-card{border-radius:20px;padding:1.5rem;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.c-card h3{font-size:1.25rem;color:#fff}
+.c-card .big{display:block;font-family:var(--serif);font-size:clamp(1.6rem,3.4vw,2rem);font-weight:600;color:var(--sun);text-decoration:none;margin-top:.5rem;min-height:44px;line-height:1.3}
+.c-card p{font-size:.95rem;color:rgba(234,246,248,.82);margin-top:.4rem}
+.c-card .sample{margin-top:.8rem}
+.rating{display:flex;align-items:baseline;gap:.5rem;margin-top:.5rem}
+.rating b{font-family:var(--serif);font-size:2.3rem;color:#fff;line-height:1}
+.rating span{color:rgba(234,246,248,.85)}
+.c-card .btn{margin-top:1rem}
+
+/* claim */
+.claim{text-align:center;background:var(--sand)}
+.claim h2{max-width:20ch;margin-left:auto;margin-right:auto}
+.claim h2 em{color:var(--pool)}
+.claim .lead{margin-left:auto;margin-right:auto}
+.contact-box{display:inline-block;margin-top:1.8rem;padding:1rem 1.6rem;border-radius:16px;background:var(--paper);border:1.5px solid var(--line);font-weight:700;font-size:1.05rem;max-width:100%;overflow-wrap:anywhere}
+
+footer{background:var(--ink);color:rgba(234,246,248,.85);padding:2.4rem 0 2.8rem;font-size:.92rem}
+footer .wrap{display:grid;gap:1.2rem}
+@media (min-width:760px){footer .wrap{grid-template-columns:1fr auto}}
+footer b{color:#fff;font-family:var(--serif);font-size:1.1rem;font-weight:600}
+footer a{color:var(--sun);display:inline-flex;min-height:44px;align-items:center}
+footer .fine{grid-column:1/-1;font-size:.78rem;color:rgba(234,246,248,.6);border-top:1px solid rgba(255,255,255,.1);padding-top:1.1rem}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.no-js .rv{opacity:1;transform:none}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="no-js">
+
+<div class="concept" role="note">
+  <div class="wrap">
+    <p>Website concept prepared for Century Pool Service, Inc. Not the business's official website.</p>
+    <a href="#claim">Get this site</a>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Century Pool Service, back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0b5f78"/><circle cx="32" cy="25" r="10" fill="#ffc857"/><path d="M8 40c6-5 10-5 16 0s10 5 16 0 10-5 16 0" fill="none" stroke="#7fe3ea" stroke-width="4.5" stroke-linecap="round"/><path d="M8 50c6-5 10-5 16 0s10 5 16 0 10-5 16 0" fill="none" stroke="#1aa7bd" stroke-width="4.5" stroke-linecap="round"/></svg>
+      <span><b>Century Pool</b><small>Service &middot; Boynton Beach</small></span>
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#area">Service area</a></li>
+      <li><a href="#contact">Hours &amp; contact</a></li>
+    </ul>
+    <a class="btn btn-sun nav-call" href="tel:+15617378605" aria-label="Call Century Pool Service at (561) 737-8605">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span class="long">(561) 737-8605</span><span class="short">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO + REQUEST FORM ================= -->
+<section class="hero" aria-labelledby="h1">
+  <div class="caustics" aria-hidden="true">
+    <div class="layer l1">
+      <svg viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+        <filter id="cz1" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feTurbulence type="turbulence" baseFrequency="0.011 0.015" numOctaves="2" seed="7"/>
+          <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -2.6 0 0 0 1.12"/>
+          <feComponentTransfer><feFuncA type="gamma" amplitude="1" exponent="3.2" offset="0"/></feComponentTransfer>
+        </filter>
+        <rect width="800" height="800" filter="url(#cz1)"/>
+      </svg>
+    </div>
+    <div class="layer l2">
+      <svg viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+        <filter id="cz2" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feTurbulence type="turbulence" baseFrequency="0.018 0.022" numOctaves="1" seed="21"/>
+          <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 .92  -3 0 0 0 1.15"/>
+          <feComponentTransfer><feFuncA type="gamma" amplitude="1" exponent="2.6" offset="0"/></feComponentTransfer>
+        </filter>
+        <rect width="800" height="800" filter="url(#cz2)"/>
+      </svg>
+    </div>
+  </div>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="sunglint" aria-hidden="true"></div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow rv">Pool service &amp; repair &middot; Boynton Beach, FL</span>
+      <h1 id="h1" class="rv d1">Clear water, <em>handled</em> since 1972.</h1>
+      <p class="lead rv d2">Pool maintenance and repairs for homes and businesses across Palm Beach County. Family owned and operated. Call the office, or leave a request and get a call back at a time that suits you.</p>
+      <div class="cta-row rv d3">
+        <a class="btn btn-sun" href="tel:+15617378605">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call (561) 737-8605
+        </a>
+        <a class="btn btn-ghost" href="#request">Request service</a>
+      </div>
+      <ul class="facts rv d3" aria-label="At a glance">
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#ffc857" d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg><span><b>4.5</b> on Birdeye &middot; 71 reviews</span></li>
+        <li><b>Since 1972</b></li>
+        <li><b>Family owned</b></li>
+      </ul>
+      <p class="hero-src rv d3">Rating from Birdeye and founding year from Angi, as listed when this concept was prepared.</p>
+    </div>
+
+    <div class="req rv d2" id="request">
+      <div class="req-head">
+        <div>
+          <span class="eyebrow">Service request</span>
+          <h2>Tell us what your pool needs.</h2>
+          <p class="sub">Out on a route and can't pick up? Leave the details here and the office calls you back.</p>
+        </div>
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.4 6 10.4A6 6 0 0 1 6 13.4C6 10.4 8.5 7.2 12 3z"/><path d="M9.2 14.2a2.9 2.9 0 0 0 2.8 2.6"/></svg></span>
+      </div>
+      <form id="reqForm" novalidate>
+        <div class="row2">
+          <div>
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="f-phone">Phone</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+          </div>
+        </div>
+        <div>
+          <label for="f-addr">Pool address</label>
+          <input id="f-addr" name="address" type="text" autocomplete="street-address" placeholder="Street, city">
+        </div>
+        <fieldset>
+          <legend class="legend">Service needed</legend>
+          <div class="chips">
+            <label><input type="radio" name="service" value="weekly" checked><span><i style="--c:#1aa7bd"></i>Weekly cleaning</span></label>
+            <label><input type="radio" name="service" value="repair"><span><i style="--c:#f2a93b"></i>Repair</span></label>
+            <label><input type="radio" name="service" value="equipment"><span><i style="--c:#0b5f78"></i>Equipment</span></label>
+            <label><input type="radio" name="service" value="green"><span><i style="--c:#5aa84a"></i>Green pool</span></label>
+            <label><input type="radio" name="service" value="other"><span><i style="--c:#8aa0aa"></i>Other</span></label>
+          </div>
+        </fieldset>
+        <div class="row2">
+          <div>
+            <label for="f-time">Best time to call you</label>
+            <select id="f-time" name="time">
+              <option>Any time</option>
+              <option>Morning</option>
+              <option>Midday</option>
+              <option>Afternoon</option>
+            </select>
+          </div>
+          <div>
+            <label for="f-note">Details <span class="opt">(optional)</span></label>
+            <input id="f-note" name="note" type="text" placeholder="e.g. pump is making noise">
+          </div>
+        </div>
+        <button class="btn btn-pool submit" type="submit">Send request</button>
+        <div class="demo-msg" id="demoMsg" role="status" aria-live="polite">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+          <span>Demo form — in the live site this goes straight to your phone and email.</span>
+        </div>
+        <p class="form-foot">Prefer to talk? <a href="tel:+15617378605">(561) 737-8605</a></p>
+      </form>
+    </div>
+  </div>
+  <div class="waterline" aria-hidden="true"></div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section" id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow rv">What we take care of</span>
+      <h2 id="svc-h" class="rv d1">Maintenance, repairs <em>and</em> the equipment behind them.</h2>
+    </div>
+    <div class="svc-grid">
+      <article class="svc rv">
+        <div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c3-2.5 5-2.5 8 0s5 2.5 8 0 5-2.5 8 0"/><path d="M4 26c3-2.5 5-2.5 8 0s5 2.5 8 0 5-2.5 8 0"/><path d="M22 4v11M17 9l5-5 5 5"/></svg></div>
+        <h3>Pool maintenance</h3>
+        <p>Regular care to keep water clear and balanced, for residential and commercial pools.</p>
+        <ul><li>Residential</li><li>Commercial</li></ul>
+      </article>
+      <article class="svc rv d1">
+        <div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 5.5a6 6 0 0 0-7.7 7.7L4.5 20.5a2.8 2.8 0 0 0 4 4l7.3-7.3a6 6 0 0 0 7.7-7.7l-3.6 3.6-3.4-.6-.6-3.4z"/></svg></div>
+        <h3>Repairs</h3>
+        <p>Repairs on pools and on the pool equipment that keeps them running.</p>
+        <ul><li>Pools</li><li>Pool equipment</li></ul>
+      </article>
+      <article class="svc rv d2">
+        <div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="5"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4M6.8 6.8l2.8 2.8M22.4 22.4l2.8 2.8M6.8 25.2l2.8-2.8M22.4 9.6l2.8-2.8"/></svg></div>
+        <h3>Equipment</h3>
+        <p>The working parts of your pool, serviced and replaced when it's time.</p>
+        <ul><li>Heaters</li><li>Pumps</li><li>Filters</li><li>Salt systems</li></ul>
+      </article>
+    </div>
+    <p class="note rv">Services as listed on the company's Angi profile. The owner confirms the final list, and can add details like visit schedules before launch.</p>
+    <div class="svc-cta rv">
+      <a class="btn btn-pool" href="#request">Request service</a>
+      <a class="btn btn-sun" href="tel:+15617378605">Call (561) 737-8605</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="section how" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow rv">How a request works</span>
+      <h2 id="how-h" class="rv d1">No phone tag. <em>Just a callback.</em></h2>
+      <p class="lead rv d2">The phone line stays the fastest way in. The request form catches everyone who calls while the office is busy, or who finds you at 9&nbsp;PM.</p>
+    </div>
+    <ol class="steps">
+      <li class="rv"><h3>Send the details</h3><p>Name, phone, the pool's address and what's wrong, in under a minute, from any phone.</p></li>
+      <li class="rv d1"><h3>It lands with the office</h3><p>On the live site each request goes straight to the office phone and email, so nothing waits in a voicemail box.</p></li>
+      <li class="rv d2"><h3>A call back at your time</h3><p>The office calls back in the window you picked to set up the visit.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= SERVICE AREA ================= -->
+<section class="section" id="area" aria-labelledby="area-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow rv">Service area</span>
+      <h2 id="area-h" class="rv d1">Based in Boynton Beach, <em>out across</em> Palm Beach County.</h2>
+    </div>
+    <div class="area-grid">
+      <div class="map rv" aria-hidden="true">
+        <svg viewBox="0 0 600 420">
+          <defs>
+            <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fe3ea"/><stop offset="1" stop-color="#1aa7bd"/></linearGradient>
+            <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#c9bb98"/></pattern>
+          </defs>
+          <rect width="600" height="420" fill="url(#dots)" opacity=".7"/>
+          <!-- intracoastal + ocean -->
+          <path d="M430 0 C415 80 448 150 428 230 C410 300 440 360 425 420 L600 420 L600 0 Z" fill="url(#sea)"/>
+          <path d="M398 0 C390 90 410 160 396 240 C386 300 404 360 396 420" fill="none" stroke="#50c6d3" stroke-width="7" opacity=".75"/>
+          <g class="wave-line" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".7">
+            <path d="M470 70c10-6 18-6 28 0s18 6 28 0"/>
+            <path d="M500 170c10-6 18-6 28 0s18 6 28 0"/>
+            <path d="M470 280c10-6 18-6 28 0s18 6 28 0"/>
+            <path d="M520 360c10-6 18-6 28 0s18 6 28 0"/>
+          </g>
+          <!-- roads -->
+          <g stroke="#d8cbaa" stroke-width="4" stroke-linecap="round">
+            <path d="M60 0 L90 420"/><path d="M250 0 L262 420"/><path d="M0 140 L410 150"/><path d="M0 290 L410 296"/>
+          </g>
+          <!-- coverage -->
+          <circle cx="300" cy="215" r="150" fill="#1aa7bd" opacity=".08"/>
+          <circle cx="300" cy="215" r="150" fill="none" stroke="#0b5f78" stroke-width="1.5" stroke-dasharray="5 7" opacity=".5"/>
+          <circle class="pulse" cx="300" cy="215" r="26" fill="#ffc857" opacity=".7"/>
+          <circle class="pulse p2" cx="300" cy="215" r="26" fill="#ffc857" opacity=".7"/>
+          <circle cx="300" cy="215" r="11" fill="#0b5f78" stroke="#fff" stroke-width="4"/>
+          <text x="300" y="262" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="700" font-size="17" fill="#0a2533">Boynton Beach</text>
+          <text x="300" y="282" text-anchor="middle" font-family="Figtree, sans-serif" font-size="12.5" fill="#557080">home base</text>
+          <text x="560" y="30" text-anchor="end" font-family="Figtree, sans-serif" font-weight="700" font-size="12" letter-spacing="2" fill="#06374b" opacity=".6">ATLANTIC</text>
+          <text x="40" y="404" font-family="Figtree, sans-serif" font-size="12" fill="#8a7a55">Illustration, not to scale</text>
+        </svg>
+      </div>
+      <div>
+        <p class="lead rv" style="margin-top:0">Listings place the company in Boynton Beach, serving Palm Beach County. The live site will list the exact neighborhoods covered.</p>
+        <p class="rv" style="margin-top:1.2rem"><span class="sample">Town list: sample, coverage confirmed with the owner</span></p>
+        <ul class="towns rv d1">
+          <li class="home">Boynton Beach</li>
+          <li>Lantana</li>
+          <li>Lake Worth Beach</li>
+          <li>Ocean Ridge</li>
+          <li>Delray Beach</li>
+          <li>Greenacres</li>
+        </ul>
+        <div class="office rv d2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <div>
+            <b>Office address: to be confirmed</b>
+            <p>Online listings show different office addresses. The live site will show one confirmed address with a directions button.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow rv">Hours &amp; contact</span>
+      <h2 id="ct-h" class="rv d1">One number, one form, <em>one answer.</em></h2>
+    </div>
+    <div class="c-grid">
+      <div class="c-card rv">
+        <h3>Call the office</h3>
+        <a class="big" href="tel:+15617378605">(561) 737-8605</a>
+        <p>Tap to call from your phone.</p>
+      </div>
+      <div class="c-card rv d1">
+        <h3>Office hours</h3>
+        <p style="font-size:1.1rem;color:#fff;font-weight:600;margin-top:.6rem">Monday to Friday, until <span style="white-space:nowrap">5:00 PM</span></p>
+        <p>Listings show an 8:00 or 8:30 AM start; weekend hours aren't listed.</p>
+        <span class="sample">Opening time: to be confirmed</span>
+      </div>
+      <div class="c-card rv d2">
+        <h3>What customers say</h3>
+        <div class="rating"><b>4.5</b><span>on Birdeye &middot; 71 reviews</span></div>
+        <p>With the owner's go-ahead, real Birdeye reviews can be shown here.</p>
+        <span class="sample">Review section: sample layout</span>
+      </div>
+    </div>
+    <div class="rv" style="margin-top:1.6rem"><a class="btn btn-sun" href="#request">Send a service request</a></div>
+  </div>
+</section>
+
+<!-- ================= CLAIM ================= -->
+<section class="section claim" id="claim" aria-labelledby="cl-h">
+  <div class="wrap">
+    <span class="eyebrow rv">For the owner</span>
+    <h2 id="cl-h" class="rv d1">Like this design? <em>It can be live on your own domain this week.</em></h2>
+    <p class="lead rv d2">This is a free concept built from public listings for Century Pool Service. We'd confirm the office address, hours and service list with you, and connect the request form to your phone and email.</p>
+    <div class="contact-box rv d3"><span data-agency-contact>Questions? Just reply to the person who shared this link with you.</span></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>Century Pool Service, Inc.</b><br>
+      Pool service and repair &middot; Boynton Beach, FL
+    </div>
+    <div>
+      <a href="tel:+15617378605">(561) 737-8605</a>
+    </div>
+    <p class="fine">Website concept prepared for Century Pool Service, Inc. Not the business's official website. Details from public listings (MapQuest, Angi, Birdeye) at time of preparation: rating 4.5 on Birdeye (71 reviews); founding year 1972 per Angi. Office address, hours and service area to be confirmed with the owner. Artwork is illustration only.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  document.body.classList.remove('no-js');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const rv = document.querySelectorAll('.rv');
+  if (reduce || !('IntersectionObserver' in window)) {
+    rv.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    rv.forEach(el => io.observe(el));
+  }
+
+  const form = document.getElementById('reqForm');
+  const msg = document.getElementById('demoMsg');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    msg.classList.remove('show');
+    void msg.offsetWidth;
+    msg.classList.add('show');
+    msg.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
